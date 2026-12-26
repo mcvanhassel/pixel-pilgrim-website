@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/12/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/12/index.md",
+  "stage": {
+    "id": 12,
+    "from": "San Juan de Ortega",
+    "to": "Burgos",
+    "km": 26.1,
+    "profile": [
+      1000,
+      1080,
+      980,
+      900,
+      860
+    ],
+    "landmark": "Burgos Cathedral",
+    "landmarkKm": 25.5,
+    "cumulativeKm": 282.9,
+    "highlight": "Desde la plaza, las dos agujas de la catedral de Burgos parecen no pesar nada. La luz atraviesa el encaje de piedra hasta las mismas puntas.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/12/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

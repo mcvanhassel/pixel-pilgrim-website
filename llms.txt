@@ -1,0 +1,25 @@
+# Pixel Pilgrim
+
+> Turn daily steps into a virtual Camino Francés on iPhone and iPad. Walk 33 pixel-art stages, collect passport stamps and reach Santiago. The first four stages are free.
+
+The app interface is English. These are public reference documents, not a fitness data API or directions for walking the physical route.
+
+## Official references
+
+- [Overview and FAQ](https://pixelpilgrim.mcvanhassel.com/llms-full.txt)
+- [Product facts](https://pixelpilgrim.mcvanhassel.com/product.json)
+- [All 33 virtual stages with elevation samples](https://pixelpilgrim.mcvanhassel.com/stages/index.json)
+- [Walking guides](https://pixelpilgrim.mcvanhassel.com/guides/index.md)
+- [App Store, availability and local prices](https://apps.apple.com/app/id6790551405)
+- [Privacy policy](https://www.flipfocus.nl/pilgrim-privacy-policy.html)
+- [Support](https://www.flipfocus.nl/contact/)
+
+## Languages
+
+- [Deutsch](https://pixelpilgrim.mcvanhassel.com/de/index.md)
+- [English](https://pixelpilgrim.mcvanhassel.com/index.md)
+- [Español](https://pixelpilgrim.mcvanhassel.com/es/index.md)
+- [Français](https://pixelpilgrim.mcvanhassel.com/fr/index.md)
+- [Italiano](https://pixelpilgrim.mcvanhassel.com/it/index.md)
+- [Nederlands](https://pixelpilgrim.mcvanhassel.com/nl/index.md)
+- [Português](https://pixelpilgrim.mcvanhassel.com/pt/index.md)

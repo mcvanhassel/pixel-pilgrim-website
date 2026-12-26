@@ -1,0 +1,21 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/guides/walking-adventure/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/guides/walking-adventure/index.md",
+  "title": "Transforma o passeio de sempre numa pequena aventura",
+  "description": "Escolhe um destino antes de sair e procura no teu bairro pormenores que te lembrem o Caminho.",
+  "sections": [
+    {
+      "title": "Escolhe um objetivo",
+      "body": "Consulta o desafio diário, Daily Quest, no ecrã Path. Faltam-te 2 000 passos e costumas dar cerca de 1 000 numa volta ao parque? Dá duas voltas e faz a segunda no sentido contrário."
+    },
+    {
+      "title": "Procura pistas no bairro",
+      "body": "Lê a história da tua etapa em Guide. Vais a caminho de Zubiri? Procura uma ponte perto de casa. Estás a chegar a Pamplona? Tenta descobrir qual é o muro mais antigo do teu percurso."
+    },
+    {
+      "title": "Envia um postal",
+      "body": "Quando chegares à próxima localidade, envia um postal em pixel art a um amigo. Conta-lhe o que descobriste no passeio e pede-lhe que escolha o tema de amanhã."
+    }
+  ]
+}

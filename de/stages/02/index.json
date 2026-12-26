@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/02/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/02/index.md",
+  "stage": {
+    "id": 2,
+    "from": "Roncesvalles",
+    "to": "Zubiri",
+    "km": 21.4,
+    "profile": [
+      950,
+      920,
+      870,
+      900,
+      810,
+      650,
+      530
+    ],
+    "cumulativeKm": 45.6,
+    "highlight": "Zwei Steinbögen überspannen in Zubiri den Arga. Der Legende nach wurden Tiere von der Tollwut geheilt, wenn man sie dreimal um den mittleren Brückenpfeiler führte.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/02/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

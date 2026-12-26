@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/07/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/07/index.md",
+  "stage": {
+    "id": 7,
+    "from": "Los Arcos",
+    "to": "Logroño",
+    "km": 27.6,
+    "profile": [
+      445,
+      480,
+      570,
+      500,
+      440,
+      385
+    ],
+    "cumulativeKm": 160.4,
+    "highlight": "Las hileras de cepas dibujan las ondulaciones de las colinas de La Rioja. En Logroño, el Ebro se desliza bajo los arcos del Puente de Piedra.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/07/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

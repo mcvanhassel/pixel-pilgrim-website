@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/23/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/23/index.md",
+  "stage": {
+    "id": 23,
+    "from": "Astorga",
+    "to": "Rabanal del Camino",
+    "km": 20.6,
+    "profile": [
+      870,
+      950,
+      1050,
+      1120,
+      1150
+    ],
+    "cumulativeKm": 523.3,
+    "highlight": "Op weg naar Rabanal staat de maaltijd op zijn kop. Bij de plaatselijke stoofpot cocido maragato komt eerst het vlees, dan de kikkererwten en groenten en tot slot de soep.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/23/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

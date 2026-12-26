@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/14/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/14/index.md",
+  "stage": {
+    "id": 14,
+    "from": "Hornillos del Camino",
+    "to": "Castrojeriz",
+    "km": 20.1,
+    "profile": [
+      825,
+      870,
+      900,
+      830,
+      800
+    ],
+    "landmark": "Ruins of San Antón",
+    "landmarkKm": 16,
+    "cumulativeKm": 324,
+    "highlight": "Kurz vor Castrojeriz führt die Straße unter den Spitzbögen von San Antón hindurch. Im Hospital des Klosters pflegten die Antoniter einst kranke Pilger.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/14/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

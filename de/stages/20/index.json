@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/20/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/20/index.md",
+  "stage": {
+    "id": 20,
+    "from": "Mansilla de las Mulas",
+    "to": "León",
+    "km": 18.5,
+    "profile": [
+      800,
+      820,
+      860,
+      900,
+      840
+    ],
+    "landmark": "León Cathedral",
+    "landmarkKm": 18,
+    "cumulativeKm": 454.4,
+    "highlight": "In der Kathedrale von León nimmt das Sonnenlicht die Farben der Glasfenster an. Langsam wandern rubinrote und tiefblaue Lichtflecken über den steinernen Boden.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/20/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

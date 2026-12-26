@@ -1,0 +1,21 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/guides/apple-health/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/guides/apple-health/index.md",
+  "title": "Como ligar o Pixel Pilgrim à app Saúde da Apple",
+  "description": "Autoriza a leitura dos passos, descobre por que falta um passeio e controla o acesso aos teus dados.",
+  "sections": [
+    {
+      "title": "Dá permissão de leitura",
+      "body": "Quando o Pixel Pilgrim pedir acesso, permite a leitura dos passos e da distância percorrida a andar e a correr. Dá uma volta curta com o iPhone e consulta os passos de hoje na app Saúde."
+    },
+    {
+      "title": "O contador continua a zero?",
+      "body": "Se a app Saúde também mostrar zero, confirma que o dispositivo que levaste regista passos. Se os passos aparecerem na app Saúde, abre o teu perfil, procura o Pixel Pilgrim entre as apps, verifica o acesso aos passos e volta a abrir o Pixel Pilgrim."
+    },
+    {
+      "title": "Os dados ficam no dispositivo",
+      "body": "O Pixel Pilgrim trata os dados no teu dispositivo e não escreve nada na app Saúde. Podes retirar a permissão nessa app. Sem distância medida, a estimativa é de 0,75 metros por passo."
+    }
+  ]
+}

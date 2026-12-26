@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/09/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/09/index.md",
+  "stage": {
+    "id": 9,
+    "from": "Nájera",
+    "to": "Santo Domingo",
+    "km": 20.7,
+    "profile": [
+      485,
+      540,
+      620,
+      660,
+      640
+    ],
+    "cumulativeKm": 210,
+    "highlight": "Un gallo y una gallina viven en la catedral de Santo Domingo de la Calzada. Según la leyenda, un gallo asado cantó para demostrar la inocencia de un peregrino.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/09/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/08/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/08/index.md",
+  "stage": {
+    "id": 8,
+    "from": "Logroño",
+    "to": "Nájera",
+    "km": 28.9,
+    "profile": [
+      385,
+      440,
+      520,
+      600,
+      560,
+      485
+    ],
+    "cumulativeKm": 189.3,
+    "highlight": "Em Nájera, a terra vermelha das vinhas ergue-se em escarpas quase verticais. As aberturas escuras no alto da rocha são grutas escavadas à mão.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/08/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

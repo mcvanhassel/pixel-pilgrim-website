@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/15/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/15/index.md",
+  "stage": {
+    "id": 15,
+    "from": "Castrojeriz",
+    "to": "Frómista",
+    "km": 24.7,
+    "profile": [
+      800,
+      900,
+      770,
+      780,
+      780
+    ],
+    "landmark": "Alto de Mostelares",
+    "landmarkKm": 4,
+    "cumulativeKm": 348.7,
+    "highlight": "Vanaf de Alto de Mostelares lijken de akkers rond Castrojeriz wel een lappendeken. Bij Frómista trekt het Canal de Castilla er een rechte streep doorheen.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/15/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

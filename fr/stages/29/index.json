@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/29/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/29/index.md",
+  "stage": {
+    "id": 29,
+    "from": "Sarria",
+    "to": "Portomarín",
+    "km": 22.2,
+    "profile": [
+      420,
+      550,
+      660,
+      600,
+      450,
+      350
+    ],
+    "landmark": "The 100 km marker",
+    "landmarkKm": 9,
+    "cumulativeKm": 669.3,
+    "highlight": "Après Ferreiros, une borne de pierre indique la distance qui vous sépare de Saint-Jacques. À peine 100 kilomètres entre ce coin paisible de Galice et la cathédrale.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/29/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

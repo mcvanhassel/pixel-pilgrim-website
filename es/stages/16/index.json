@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/16/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/16/index.md",
+  "stage": {
+    "id": 16,
+    "from": "Frómista",
+    "to": "Carrión de los Condes",
+    "km": 18.8,
+    "profile": [
+      780,
+      790,
+      810,
+      830,
+      830
+    ],
+    "cumulativeKm": 367.5,
+    "highlight": "En Carrión de los Condes, una hilera de figuras de piedra sigue la curva de la portada de Santiago. Son artesanos medievales en plena faena.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/16/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

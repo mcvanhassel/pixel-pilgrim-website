@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/18/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/18/index.md",
+  "stage": {
+    "id": 18,
+    "from": "Terradillos",
+    "to": "El Burgo Ranero",
+    "km": 23.2,
+    "profile": [
+      880,
+      850,
+      810,
+      870,
+      880
+    ],
+    "landmark": "Sahagún · halfway point",
+    "landmarkKm": 13,
+    "cumulativeKm": 417,
+    "highlight": "À entrada de Sahagún, duas figuras de pedra assinalam a metade simbólica do Caminho Francês. Aqui sabe tão bem olhar para trás como olhar em frente.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/18/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/19/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/19/index.md",
+  "stage": {
+    "id": 19,
+    "from": "El Burgo Ranero",
+    "to": "Mansilla de las Mulas",
+    "km": 18.9,
+    "profile": [
+      880,
+      860,
+      830,
+      800,
+      800
+    ],
+    "cumulativeKm": 435.9,
+    "highlight": "At Mansilla de las Mulas, rounded river stones are packed into thick medieval walls. The Esla, which smoothed those stones, flows just beyond them.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/19/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

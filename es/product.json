@@ -1,0 +1,108 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/index.md",
+  "name": "Pixel Pilgrim",
+  "developer": "Maurits van Hassel",
+  "appStoreId": "6790551405",
+  "appStore": "https://apps.apple.com/app/id6790551405",
+  "platforms": [
+    "iOS 15.0+",
+    "iPadOS 15.0+"
+  ],
+  "appLanguages": [
+    "en"
+  ],
+  "websiteLanguages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl",
+    "pt"
+  ],
+  "route": "Camino Francés",
+  "totalKm": 765.4,
+  "stages": 33,
+  "freeStages": 4,
+  "freeKm": 89.9,
+  "fullRoute": "one-time in-app purchase",
+  "subscription": false,
+  "ads": false,
+  "accountRequired": false,
+  "locationRequired": false,
+  "privacyPolicy": "https://www.flipfocus.nl/pilgrim-privacy-policy.html",
+  "support": "https://www.flipfocus.nl/contact/",
+  "description": "Convierte tus pasos diarios en un viaje virtual por el Camino Francés en tu iPhone o iPad. Recorre 33 etapas en pixel art, sella tu credencial y llega a Santiago. Las cuatro primeras etapas son gratis.",
+  "pricing": [
+    [
+      "Las cuatro primeras etapas",
+      "Recorre gratis los 89,9 km hasta Puente la Reina. Personaliza a tu peregrino y consigue los cuatro primeros sellos."
+    ],
+    [
+      "The Full Camino",
+      "Desbloquea las 29 etapas restantes con una sola compra. Al desbloquearlas, también se suma la distancia que ya hayas recorrido de más. Consulta el precio de tu región en el App Store."
+    ]
+  ],
+  "features": [
+    [
+      "Crea tu peregrino",
+      "Elige sombrero, túnica y mochila. Conecta la app Salud de Apple y dale permiso a Pixel Pilgrim para contar tus pasos."
+    ],
+    [
+      "Camina donde quieras",
+      "Acepta una misión diaria, observa cómo cambia el paisaje y consulta el widget para ver cuál es el próximo pueblo."
+    ],
+    [
+      "Sigue la ruta",
+      "Mira dónde estás en el mapa de píxeles. La previsión de llegada se ajusta a tu ritmo al caminar."
+    ],
+    [
+      "Descubre cada parada",
+      "Consulta el perfil de desnivel, los lugares de interés y las historias locales en la guía de cada etapa."
+    ],
+    [
+      "Celebra tu llegada",
+      "Completa una etapa y consigue su sello. Al llegar a Santiago recibirás una Compostela virtual."
+    ],
+    [
+      "Guarda tus recuerdos",
+      "Repasa tus caminatas, consulta tus rachas y comparte una postal de píxeles."
+    ]
+  ],
+  "faq": [
+    {
+      "question": "¿Tengo que viajar a España?",
+      "answer": "No. Tus pasos diarios cuentan estés donde estés. Pixel Pilgrim es un viaje virtual, no una guía GPS para seguir la ruta.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/es/#answer-1"
+    },
+    {
+      "question": "¿Cuánto mide la ruta?",
+      "answer": "El Camino Francés de la app recorre 765,4 km en 33 etapas desde Saint-Jean-Pied-de-Port hasta Santiago de Compostela.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/es/#answer-2"
+    },
+    {
+      "question": "¿En qué dispositivos e idiomas está disponible?",
+      "answer": "Pixel Pilgrim solo está en inglés para iPhone y iPad con iOS o iPadOS 15 o posterior. La web está disponible en siete idiomas.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/es/#answer-3"
+    },
+    {
+      "question": "¿Necesita saber mi ubicación?",
+      "answer": "No. Con tu permiso, Pixel Pilgrim lee los datos de tus caminatas en la app Salud de Apple. Tu progreso se guarda en tu dispositivo. No necesitas una cuenta, no hay anuncios y no se rastrea tu ubicación.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/es/#answer-4"
+    },
+    {
+      "question": "¿Por qué aún no aparecen mis pasos?",
+      "answer": "La app Salud de Apple puede actualizar los datos por lotes. Revisa los permisos de lectura de Pixel Pilgrim en Salud, espera unos minutos a que lleguen los datos y vuelve a abrir Pixel Pilgrim.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/es/#answer-5"
+    },
+    {
+      "question": "¿Hay alguna suscripción?",
+      "answer": "No. Las etapas 1 a 4 son gratis. The Full Camino es una compra única y opcional.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/es/#answer-6"
+    }
+  ],
+  "stageData": "https://pixelpilgrim.mcvanhassel.com/es/stages/index.json",
+  "guides": "https://pixelpilgrim.mcvanhassel.com/es/guides/index.json"
+}

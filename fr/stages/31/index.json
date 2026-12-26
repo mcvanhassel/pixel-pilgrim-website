@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/31/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/31/index.md",
+  "stage": {
+    "id": 31,
+    "from": "Palas de Rei",
+    "to": "Arzúa",
+    "km": 28.5,
+    "profile": [
+      565,
+      500,
+      450,
+      510,
+      390
+    ],
+    "cumulativeKm": 722.6,
+    "highlight": "Au-delà des douces collines de Melide se trouve Arzúa, réputée pour son fromage crémeux. Sous sa fine croûte, l’Arzúa-Ulloa dévoile une pâte souple d’un jaune pâle.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/31/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

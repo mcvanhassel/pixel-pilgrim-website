@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pixelpilgrim.mcvanhassel.com/sitemap.xml

@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/16/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/16/index.md",
+  "stage": {
+    "id": 16,
+    "from": "Frómista",
+    "to": "Carrión de los Condes",
+    "km": 18.8,
+    "profile": [
+      780,
+      790,
+      810,
+      830,
+      830
+    ],
+    "cumulativeKm": 367.5,
+    "highlight": "Über dem Eingang der Santiagokirche in Carrión de los Condes folgen steinerne Figuren dem Schwung des Bogens. Sie zeigen mittelalterliche Handwerker bei der Arbeit.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/16/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

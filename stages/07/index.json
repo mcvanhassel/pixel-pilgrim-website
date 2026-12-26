@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/07/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/07/index.md",
+  "stage": {
+    "id": 7,
+    "from": "Los Arcos",
+    "to": "Logroño",
+    "km": 27.6,
+    "profile": [
+      445,
+      480,
+      570,
+      500,
+      440,
+      385
+    ],
+    "cumulativeKm": 160.4,
+    "highlight": "Rows of vines trace the folds of the hills on the way into La Rioja. At Logroño, the broad Ebro slips beneath the Stone Bridge.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/07/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

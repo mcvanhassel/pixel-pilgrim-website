@@ -1,0 +1,37 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/guides/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/guides/index.md",
+  "guides": [
+    {
+      "title": "Comment faire le chemin de Compostelle virtuellement depuis chez vous",
+      "description": "Vos promenades quotidiennes vous mènent de Saint-Jean-Pied-de-Port à Saint-Jacques-de-Compostelle. Premier objectif : obtenir un tampon.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/guides/virtual-camino/"
+    },
+    {
+      "title": "Combien de pas faut-il pour faire le chemin de Compostelle ?",
+      "description": "Estimez le nombre de pas nécessaires pour parcourir tout le Camino Francés virtuel ou rejoindre le prochain village.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/guides/how-many-steps/"
+    },
+    {
+      "title": "Combien de temps faut-il à 5 000 pas par jour pour rejoindre Compostelle ?",
+      "description": "Prévoyez 205 jours de marche pour le Camino Francés virtuel. Quel délai prévoir si vous faites une pause le week-end ?",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/guides/5000-steps-a-day/"
+    },
+    {
+      "title": "Transformez votre promenade habituelle en petite aventure",
+      "description": "Choisissez un but avant de partir et cherchez dans votre quartier un détail qui évoque le chemin de Compostelle.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/guides/walking-adventure/"
+    },
+    {
+      "title": "Le Camino Francés en 33 étapes virtuelles",
+      "description": "Voici quelques repères pour vous situer sur les 765,4 km du parcours de Pixel Pilgrim jusqu’à Saint-Jacques-de-Compostelle.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/guides/camino-frances/"
+    },
+    {
+      "title": "Comment connecter Pixel Pilgrim à l’app Santé d’Apple",
+      "description": "Autorisez la lecture des pas, vérifiez pourquoi une balade manque et gardez la main sur vos données de santé.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/guides/apple-health/"
+    }
+  ]
+}

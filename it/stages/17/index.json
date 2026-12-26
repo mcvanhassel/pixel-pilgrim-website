@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/17/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/17/index.md",
+  "stage": {
+    "id": 17,
+    "from": "Carrión de los Condes",
+    "to": "Terradillos",
+    "km": 26.3,
+    "profile": [
+      830,
+      850,
+      880,
+      900,
+      880
+    ],
+    "cumulativeKm": 393.8,
+    "highlight": "Oltre Carrión, l’antica strada romana corre per chilometri in aperta campagna. Sulla via di Terradillos persino un albero solitario diventa un punto di riferimento.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/17/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

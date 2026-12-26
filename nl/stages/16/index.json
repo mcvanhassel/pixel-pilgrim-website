@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/16/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/16/index.md",
+  "stage": {
+    "id": 16,
+    "from": "Frómista",
+    "to": "Carrión de los Condes",
+    "km": 18.8,
+    "profile": [
+      780,
+      790,
+      810,
+      830,
+      830
+    ],
+    "cumulativeKm": 367.5,
+    "highlight": "Rond de ingang van de Santiagokerk in Carrión de los Condes staan middeleeuwse ambachtslieden in steen gehouwen. Elk figuurtje gaat op in zijn werk.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/16/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

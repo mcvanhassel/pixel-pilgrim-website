@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/10/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/10/index.md",
+  "stage": {
+    "id": 10,
+    "from": "Santo Domingo",
+    "to": "Belorado",
+    "km": 22.9,
+    "profile": [
+      640,
+      700,
+      740,
+      770,
+      770
+    ],
+    "cumulativeKm": 232.9,
+    "highlight": "A caminho de Belorado, os campos de cereais estendem-se a perder de vista. No alto das torres das igrejas, as cegonhas-brancas juntam ramos até formar ninhos enormes.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/10/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

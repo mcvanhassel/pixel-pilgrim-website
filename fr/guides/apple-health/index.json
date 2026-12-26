@@ -1,0 +1,21 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/guides/apple-health/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/guides/apple-health/index.md",
+  "title": "Comment connecter Pixel Pilgrim à l’app Santé d’Apple",
+  "description": "Autorisez la lecture des pas, vérifiez pourquoi une balade manque et gardez la main sur vos données de santé.",
+  "sections": [
+    {
+      "title": "Autorisez la lecture",
+      "body": "À la demande de Pixel Pilgrim, autorisez la lecture de vos pas et de la distance parcourue en marchant et en courant. Faites un petit tour avec votre iPhone, puis vérifiez vos pas du jour dans Santé."
+    },
+    {
+      "title": "Le compteur reste à zéro ?",
+      "body": "Si Santé affiche aussi zéro, vérifiez que l’appareil emporté enregistre vos pas. Si Santé affiche vos pas, ouvrez votre profil dans Santé, trouvez Pixel Pilgrim parmi les apps, vérifiez l’accès aux pas et rouvrez Pixel Pilgrim."
+    },
+    {
+      "title": "Vos données restent sur votre appareil",
+      "body": "Pixel Pilgrim traite les données sur votre appareil sans rien écrire dans Santé. Vous pouvez y révoquer l’accès. Sans distance mesurée, l’app compte 0,75 mètre par pas."
+    }
+  ]
+}

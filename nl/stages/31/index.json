@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/31/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/31/index.md",
+  "stage": {
+    "id": 31,
+    "from": "Palas de Rei",
+    "to": "Arzúa",
+    "km": 28.5,
+    "profile": [
+      565,
+      500,
+      450,
+      510,
+      390
+    ],
+    "cumulativeKm": 722.6,
+    "highlight": "Voorbij de glooiende heuvels van Melide ligt Arzúa, bekend om zijn romige kaas. Onder de dunne korst is de Arzúa-Ulloa zacht en lichtgeel.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/31/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/08/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/08/index.md",
+  "stage": {
+    "id": 8,
+    "from": "Logroño",
+    "to": "Nájera",
+    "km": 28.9,
+    "profile": [
+      385,
+      440,
+      520,
+      600,
+      560,
+      485
+    ],
+    "cumulativeKm": 189.3,
+    "highlight": "In Nájera rijst de rode grond van de wijngaarden op als een steile rotswand. De donkere gaten hoog in de wand zijn uitgehakte grotten.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/08/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

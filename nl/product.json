@@ -1,0 +1,108 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/index.md",
+  "name": "Pixel Pilgrim",
+  "developer": "Maurits van Hassel",
+  "appStoreId": "6790551405",
+  "appStore": "https://apps.apple.com/app/id6790551405",
+  "platforms": [
+    "iOS 15.0+",
+    "iPadOS 15.0+"
+  ],
+  "appLanguages": [
+    "en"
+  ],
+  "websiteLanguages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl",
+    "pt"
+  ],
+  "route": "Camino Francés",
+  "totalKm": 765.4,
+  "stages": 33,
+  "freeStages": 4,
+  "freeKm": 89.9,
+  "fullRoute": "one-time in-app purchase",
+  "subscription": false,
+  "ads": false,
+  "accountRequired": false,
+  "locationRequired": false,
+  "privacyPolicy": "https://www.flipfocus.nl/pilgrim-privacy-policy.html",
+  "support": "https://www.flipfocus.nl/contact/",
+  "description": "Loop met je dagelijkse stappen de virtuele Camino Francés op je iPhone of iPad. Wandel door 33 etappes in pixelstijl, verzamel stempels in je pelgrimspas en bereik Santiago. De eerste vier etappes zijn gratis.",
+  "pricing": [
+    [
+      "Eerste vier etappes",
+      "Loop gratis 89,9 km naar Puente la Reina. Geef je pelgrim een eigen stijl en verzamel de eerste vier stempels."
+    ],
+    [
+      "The Full Camino",
+      "Ontgrendel de overige 29 etappes met één aankoop. Heb je al verder gelopen? Die extra afstand telt dan ook mee. Bekijk de prijs voor jouw regio in de App Store."
+    ]
+  ],
+  "features": [
+    [
+      "Kies je eigen stijl",
+      "Kies een hoed, tuniek en rugzak. Koppel Apple Gezondheid en geef de app toestemming om je stappen te tellen."
+    ],
+    [
+      "Loop waar je wilt",
+      "Ga de dagelijkse uitdaging aan, zie het landschap veranderen en kijk in de widget welke plaats je straks bereikt."
+    ],
+    [
+      "Volg de route",
+      "Bekijk op de pixelkaart waar je bent. Je verwachte aankomstdatum past zich aan je wandeltempo aan."
+    ],
+    [
+      "Ontdek elke halte",
+      "Bekijk hoogteprofielen en bezienswaardigheden in de etappegids en lees verhalen uit de streek."
+    ],
+    [
+      "Vier je aankomst",
+      "Voltooi een etappe en verzamel de bijbehorende stempel. In Santiago verdien je een virtuele Compostela."
+    ],
+    [
+      "Bewaar je herinneringen",
+      "Blik terug op je wandelingen, bekijk hoeveel dagen je achter elkaar hebt gelopen en deel een ansichtkaart in pixelstijl."
+    ]
+  ],
+  "faq": [
+    {
+      "question": "Moet ik naar Spanje reizen?",
+      "answer": "Nee. Je dagelijkse stappen tellen mee, waar je ook loopt. Pixel Pilgrim is een virtuele reis, geen gps-gids voor onderweg.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/nl/#answer-1"
+    },
+    {
+      "question": "Hoe lang is de route?",
+      "answer": "In de app loop je de Camino Francés van Saint-Jean-Pied-de-Port naar Santiago de Compostela: 765,4 km in 33 etappes.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/nl/#answer-2"
+    },
+    {
+      "question": "Op welke apparaten en in welke talen is de app beschikbaar?",
+      "answer": "Pixel Pilgrim is alleen in het Engels beschikbaar voor iPhone en iPad met iOS of iPadOS 15 of hoger. De website is beschikbaar in zeven talen.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/nl/#answer-3"
+    },
+    {
+      "question": "Heeft de app mijn locatie nodig?",
+      "answer": "Nee. Met jouw toestemming leest Pixel Pilgrim je wandelgegevens uit Apple Gezondheid. Je voortgang blijft op je apparaat. Je hebt geen account nodig, je ziet geen reclame en je locatie wordt niet bijgehouden.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/nl/#answer-4"
+    },
+    {
+      "question": "Waarom zie ik mijn stappen nog niet?",
+      "answer": "Apple Gezondheid verwerkt soms meerdere updates tegelijk. Controleer in Gezondheid of de app je gegevens mag lezen. Wacht een paar minuten tot de gegevens binnen zijn en open Pixel Pilgrim opnieuw.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/nl/#answer-5"
+    },
+    {
+      "question": "Is er een abonnement?",
+      "answer": "Nee. Etappe 1 tot en met 4 zijn gratis. The Full Camino is een optionele, eenmalige aankoop.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/nl/#answer-6"
+    }
+  ],
+  "stageData": "https://pixelpilgrim.mcvanhassel.com/nl/stages/index.json",
+  "guides": "https://pixelpilgrim.mcvanhassel.com/nl/guides/index.json"
+}

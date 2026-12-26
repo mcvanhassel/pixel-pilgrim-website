@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/21/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/21/index.md",
+  "stage": {
+    "id": 21,
+    "from": "León",
+    "to": "San Martín del Camino",
+    "km": 24.6,
+    "profile": [
+      840,
+      880,
+      920,
+      890,
+      870
+    ],
+    "cumulativeKm": 479,
+    "highlight": "Aan de horizon van de uitgestrekte Páramo verschijnt een reusachtige paddenstoel. Het is de watertoren die al van verre de ligging van San Martín del Camino verraadt.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/21/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

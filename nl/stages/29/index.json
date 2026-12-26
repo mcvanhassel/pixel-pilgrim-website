@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/29/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/29/index.md",
+  "stage": {
+    "id": 29,
+    "from": "Sarria",
+    "to": "Portomarín",
+    "km": 22.2,
+    "profile": [
+      420,
+      550,
+      660,
+      600,
+      450,
+      350
+    ],
+    "landmark": "The 100 km marker",
+    "landmarkKm": 9,
+    "cumulativeKm": 669.3,
+    "highlight": "Voorbij Ferreiros staat op een stenen paal hoeveel kilometer het nog is naar Santiago. Tussen dit stille stukje Galicië en de kathedraal liggen er nog maar 100.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/29/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

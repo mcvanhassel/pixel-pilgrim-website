@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/33/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/33/index.md",
+  "stage": {
+    "id": 33,
+    "from": "O Pedrouzo",
+    "to": "Santiago de Compostela",
+    "km": 20,
+    "profile": [
+      280,
+      320,
+      370,
+      310,
+      260
+    ],
+    "landmark": "Monte do Gozo",
+    "landmarkKm": 15.5,
+    "cumulativeKm": 765.4,
+    "highlight": "Monte do Gozo signifie mont de la Joie. Depuis des siècles, les pèlerins guettent ici le premier aperçu des tours de la cathédrale de Saint-Jacques-de-Compostelle.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/33/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

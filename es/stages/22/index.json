@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/22/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/22/index.md",
+  "stage": {
+    "id": 22,
+    "from": "San Martín del Camino",
+    "to": "Astorga",
+    "km": 23.7,
+    "profile": [
+      870,
+      850,
+      820,
+      900,
+      870
+    ],
+    "landmark": "Puente de Órbigo",
+    "landmarkKm": 7,
+    "cumulativeKm": 502.7,
+    "highlight": "En 1434, junto al largo puente de piedra de Hospital de Órbigo, Suero de Quiñones y sus compañeros retaron a justa a los caballeros que pasaban por allí.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/22/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/26/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/26/index.md",
+  "stage": {
+    "id": 26,
+    "from": "Villafranca del Bierzo",
+    "to": "O Cebreiro",
+    "km": 28.4,
+    "profile": [
+      504,
+      560,
+      630,
+      750,
+      1000,
+      1200,
+      1300
+    ],
+    "landmark": "O Cebreiro",
+    "landmarkKm": 27.5,
+    "cumulativeKm": 607.9,
+    "highlight": "In O Cebreiro kringelt de mist rond de lage stenen muren van de pallozas. De dikke strodaken van deze traditionele Galicische huizen reiken haast tot de grond.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/26/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

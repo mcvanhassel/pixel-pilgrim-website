@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/21/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/21/index.md",
+  "stage": {
+    "id": 21,
+    "from": "León",
+    "to": "San Martín del Camino",
+    "km": 24.6,
+    "profile": [
+      840,
+      880,
+      920,
+      890,
+      870
+    ],
+    "cumulativeKm": 479,
+    "highlight": "All’orizzonte della vasta pianura del Páramo spunta un fungo gigantesco. È la torre dell’acqua che annuncia da lontano il paese di San Martín del Camino.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/21/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

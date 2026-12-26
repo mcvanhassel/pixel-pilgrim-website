@@ -1,0 +1,108 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/index.md",
+  "name": "Pixel Pilgrim",
+  "developer": "Maurits van Hassel",
+  "appStoreId": "6790551405",
+  "appStore": "https://apps.apple.com/app/id6790551405",
+  "platforms": [
+    "iOS 15.0+",
+    "iPadOS 15.0+"
+  ],
+  "appLanguages": [
+    "en"
+  ],
+  "websiteLanguages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl",
+    "pt"
+  ],
+  "route": "Camino Francés",
+  "totalKm": 765.4,
+  "stages": 33,
+  "freeStages": 4,
+  "freeKm": 89.9,
+  "fullRoute": "one-time in-app purchase",
+  "subscription": false,
+  "ads": false,
+  "accountRequired": false,
+  "locationRequired": false,
+  "privacyPolicy": "https://www.flipfocus.nl/pilgrim-privacy-policy.html",
+  "support": "https://www.flipfocus.nl/contact/",
+  "description": "Sur iPhone et iPad, vos pas quotidiens vous font avancer sur le Camino Francés virtuel. Parcourez 33 étapes en pixel art, collectionnez les tampons dans votre carnet de pèlerin et rejoignez Saint-Jacques-de-Compostelle. Les quatre premières étapes sont gratuites.",
+  "pricing": [
+    [
+      "Les quatre premières étapes",
+      "Parcourez gratuitement les 89,9 km jusqu’à Puente la Reina. Personnalisez votre pèlerin et collectionnez les quatre premiers tampons."
+    ],
+    [
+      "The Full Camino",
+      "Débloquez les 29 étapes restantes en un seul achat. Si vous avez déjà marché plus loin, la distance supplémentaire sera prise en compte dès le déblocage. Consultez l’App Store pour connaître le prix dans votre région."
+    ]
+  ],
+  "features": [
+    [
+      "À votre image",
+      "Choisissez un chapeau, une tunique et un sac à dos. Connectez Pixel Pilgrim à l’app Santé d’Apple et autorisez le comptage de vos pas."
+    ],
+    [
+      "Marchez où vous voulez",
+      "Relevez le défi du jour, regardez le paysage changer et consultez le widget pour connaître la prochaine localité."
+    ],
+    [
+      "Suivez le chemin",
+      "Repérez-vous sur la carte en pixel art. Votre date d’arrivée estimée s’adapte à votre rythme de marche."
+    ],
+    [
+      "Découvrez chaque halte",
+      "Consultez le guide d’étape pour découvrir le profil du parcours, les sites à voir et les récits de la région."
+    ],
+    [
+      "Fêtez votre arrivée",
+      "Terminez une étape pour obtenir son tampon. À Saint-Jacques-de-Compostelle, vous recevrez une Compostela virtuelle."
+    ],
+    [
+      "Gardez vos souvenirs",
+      "Retrouvez vos marches passées, consultez vos séries de jours de marche consécutifs et partagez une carte postale en pixel art."
+    ]
+  ],
+  "faq": [
+    {
+      "question": "Dois-je me rendre en Espagne ?",
+      "answer": "Non. Vos pas du quotidien comptent, où que vous marchiez. Pixel Pilgrim propose un voyage virtuel et ne sert pas de guide GPS sur les sentiers.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/#answer-1"
+    },
+    {
+      "question": "Quelle est la longueur du parcours ?",
+      "answer": "Dans l’app, le Camino Francés relie Saint-Jean-Pied-de-Port à Saint-Jacques-de-Compostelle en 33 étapes sur 765,4 km.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/#answer-2"
+    },
+    {
+      "question": "Quels appareils et quelles langues sont pris en charge ?",
+      "answer": "Pixel Pilgrim est disponible uniquement en anglais sur iPhone et iPad à partir d’iOS 15 ou d’iPadOS 15. Le site est disponible en sept langues.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/#answer-3"
+    },
+    {
+      "question": "L’app a-t-elle besoin de ma position ?",
+      "answer": "Non. Avec votre autorisation, Pixel Pilgrim lit vos données de marche dans l’app Santé d’Apple. Votre progression reste sur votre appareil. Aucun compte à créer, aucune publicité et aucun suivi de votre position.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/#answer-4"
+    },
+    {
+      "question": "Pourquoi mes pas ne s’affichent-ils pas encore ?",
+      "answer": "L’app Santé d’Apple regroupe parfois les mises à jour. Vérifiez dans Santé que Pixel Pilgrim est autorisé à lire vos données. Patientez quelques minutes le temps que les données arrivent, puis rouvrez Pixel Pilgrim.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/#answer-5"
+    },
+    {
+      "question": "Y a-t-il un abonnement ?",
+      "answer": "Non. Les étapes 1 à 4 sont gratuites. The Full Camino est un achat unique et facultatif.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/#answer-6"
+    }
+  ],
+  "stageData": "https://pixelpilgrim.mcvanhassel.com/fr/stages/index.json",
+  "guides": "https://pixelpilgrim.mcvanhassel.com/fr/guides/index.json"
+}

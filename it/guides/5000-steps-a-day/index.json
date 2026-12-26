@@ -1,0 +1,21 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/guides/5000-steps-a-day/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/guides/5000-steps-a-day/index.md",
+  "title": "Quanto dura il Cammino con 5.000 passi al giorno?",
+  "description": "Per il Cammino Francese virtuale calcola 205 giorni di cammino. Ecco cosa cambia se ti fermi nel fine settimana.",
+  "sections": [
+    {
+      "title": "Conta i giorni in cui cammini",
+      "body": "Con il ritmo Realistic e una lunghezza stimata di 0,75 metri a passo, percorri 3,75 km al giorno. Dopo 204 giorni sei a 765 km. Per il giorno 205 restano 400 metri."
+    },
+    {
+      "title": "Aggiungi i giorni di riposo",
+      "body": "Immagina di partire di lunedì e di non accumulare passi nei giorni di pausa. Se riposi la domenica, arrivi il giorno 239. Se cammini solo dal lunedì al venerdì, finisci il venerdì della settimana 41, al giorno 285."
+    },
+    {
+      "title": "Rifai i conti dopo una settimana",
+      "body": "Somma i chilometri virtuali degli ultimi sette giorni, anche quelli in cui hai camminato poco. Dividi la distanza rimanente per il totale settimanale per stimare quante settimane ti mancano."
+    }
+  ]
+}

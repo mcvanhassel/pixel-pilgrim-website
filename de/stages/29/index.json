@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/29/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/29/index.md",
+  "stage": {
+    "id": 29,
+    "from": "Sarria",
+    "to": "Portomarín",
+    "km": 22.2,
+    "profile": [
+      420,
+      550,
+      660,
+      600,
+      450,
+      350
+    ],
+    "landmark": "The 100 km marker",
+    "landmarkKm": 9,
+    "cumulativeKm": 669.3,
+    "highlight": "Hinter Ferreiros verrät ein steinerner Wegweiser, wie weit es noch bis Santiago ist. Nur 100 Kilometer trennen diesen stillen Winkel Galiciens von der Kathedrale.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/29/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

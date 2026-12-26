@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/16/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/16/index.md",
+  "stage": {
+    "id": 16,
+    "from": "Frómista",
+    "to": "Carrión de los Condes",
+    "km": 18.8,
+    "profile": [
+      780,
+      790,
+      810,
+      830,
+      830
+    ],
+    "cumulativeKm": 367.5,
+    "highlight": "A Carrión de los Condes, un corteo di figure in pietra segue la curva del portale della chiesa di Santiago. Sono artigiani medievali intenti al lavoro.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/16/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

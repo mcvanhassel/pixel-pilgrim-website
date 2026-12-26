@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/23/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/23/index.md",
+  "stage": {
+    "id": 23,
+    "from": "Astorga",
+    "to": "Rabanal del Camino",
+    "km": 20.6,
+    "profile": [
+      870,
+      950,
+      1050,
+      1120,
+      1150
+    ],
+    "cumulativeKm": 523.3,
+    "highlight": "Auf dem Weg nach Rabanal steht die Speisenfolge Kopf. Beim traditionellen Eintopf Cocido maragato gibt es erst Fleisch, dann Kichererbsen und Gemüse und zum Schluss die Suppe.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/23/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

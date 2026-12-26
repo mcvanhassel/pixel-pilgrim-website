@@ -1,0 +1,27 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/26/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/26/index.md",
+  "stage": {
+    "id": 26,
+    "from": "Villafranca del Bierzo",
+    "to": "O Cebreiro",
+    "km": 28.4,
+    "profile": [
+      504,
+      560,
+      630,
+      750,
+      1000,
+      1200,
+      1300
+    ],
+    "landmark": "O Cebreiro",
+    "landmarkKm": 27.5,
+    "cumulativeKm": 607.9,
+    "highlight": "Em O Cebreiro, a névoa envolve os muros baixos de pedra das palhoças. Os grossos telhados de colmo destas casas tradicionais galegas quase tocam no chão.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/26/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

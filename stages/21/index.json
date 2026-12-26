@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/21/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/21/index.md",
+  "stage": {
+    "id": 21,
+    "from": "León",
+    "to": "San Martín del Camino",
+    "km": 24.6,
+    "profile": [
+      840,
+      880,
+      920,
+      890,
+      870
+    ],
+    "cumulativeKm": 479,
+    "highlight": "On the open plains of the Páramo, the skyline has a curious new shape. A mushroom-shaped water tower marks the village of San Martín del Camino.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/21/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

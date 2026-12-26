@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/28/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/28/index.md",
+  "stage": {
+    "id": 28,
+    "from": "Triacastela",
+    "to": "Sarria",
+    "km": 18.4,
+    "profile": [
+      665,
+      800,
+      895,
+      700,
+      500,
+      420
+    ],
+    "cumulativeKm": 647.1,
+    "highlight": "Between Triacastela and Sarria, old oaks knit a canopy over sunken lanes. Gaps in the mossy stone walls frame glimpses of tiny Galician hamlets.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/28/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/guides/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/guides/index.md",
+  "guides": [
+    {
+      "title": "So gehst du den Jakobsweg virtuell von zu Hause aus",
+      "description": "Mit deinen täglichen Spaziergängen kommst du von Saint-Jean-Pied-de-Port bis nach Santiago de Compostela. Dein erstes Ziel ist ein Stempel.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/de/guides/virtual-camino/"
+    },
+    {
+      "title": "Wie viele Schritte brauchst du für den Jakobsweg?",
+      "description": "So schätzt du die Schrittzahl für den ganzen Camino Francés oder nur bis zum nächsten Ort.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/de/guides/how-many-steps/"
+    },
+    {
+      "title": "Wie lange dauert der Jakobsweg mit 5.000 Schritten am Tag?",
+      "description": "Für den virtuellen Camino Francés brauchst du etwa 205 Gehtage. So wirken sich freie Wochenenden aus.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/de/guides/5000-steps-a-day/"
+    },
+    {
+      "title": "Mach aus deiner gewohnten Runde ein kleines Abenteuer",
+      "description": "Gib deinem Spaziergang ein Ziel und entdecke ein Stück Jakobsweg in deinem Viertel.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/de/guides/walking-adventure/"
+    },
+    {
+      "title": "Der Camino Francés in 33 virtuellen Etappen",
+      "description": "An diesen Orten kannst du dich auf der 765,4 km langen Strecke nach Santiago de Compostela orientieren.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/de/guides/camino-frances/"
+    },
+    {
+      "title": "Pixel Pilgrim mit Apple Health verbinden",
+      "description": "So gibst du deine Schritte frei, prüfst fehlende Einträge und behältst die Kontrolle über deine Gesundheitsdaten.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/de/guides/apple-health/"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/04/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/04/index.md",
+  "stage": {
+    "id": 4,
+    "from": "Pamplona",
+    "to": "Puente la Reina",
+    "km": 23.9,
+    "profile": [
+      420,
+      480,
+      600,
+      770,
+      600,
+      450,
+      345
+    ],
+    "landmark": "Alto del Perdón",
+    "landmarkKm": 13,
+    "cumulativeKm": 89.9,
+    "highlight": "Op de kam van de Alto del Perdón leunt een stoet metalen pelgrims tegen de wind in. Achter hen draaien de witte wieken van windturbines.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/04/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

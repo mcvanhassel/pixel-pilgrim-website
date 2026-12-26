@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/12/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/12/index.md",
+  "stage": {
+    "id": 12,
+    "from": "San Juan de Ortega",
+    "to": "Burgos",
+    "km": 26.1,
+    "profile": [
+      1000,
+      1080,
+      980,
+      900,
+      860
+    ],
+    "landmark": "Burgos Cathedral",
+    "landmarkKm": 25.5,
+    "cumulativeKm": 282.9,
+    "highlight": "The twin spires of Burgos Cathedral look almost weightless from the square below. Daylight shines through the intricate stonework right up to their tips.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/12/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

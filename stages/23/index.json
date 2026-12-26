@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/23/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/23/index.md",
+  "stage": {
+    "id": 23,
+    "from": "Astorga",
+    "to": "Rabanal del Camino",
+    "km": 20.6,
+    "profile": [
+      870,
+      950,
+      1050,
+      1120,
+      1150
+    ],
+    "cumulativeKm": 523.3,
+    "highlight": "On the climb towards Rabanal, even lunch changes course. The local cocido maragato starts with meat, followed by chickpeas and vegetables, with soup to finish.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/23/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

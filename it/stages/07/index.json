@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/07/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/07/index.md",
+  "stage": {
+    "id": 7,
+    "from": "Los Arcos",
+    "to": "Logroño",
+    "km": 27.6,
+    "profile": [
+      445,
+      480,
+      570,
+      500,
+      440,
+      385
+    ],
+    "cumulativeKm": 160.4,
+    "highlight": "I filari di viti seguono le pieghe delle colline della Rioja. A Logroño, le acque dell’Ebro scorrono sotto le arcate del Ponte di Pietra.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/07/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

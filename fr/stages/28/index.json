@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/28/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/28/index.md",
+  "stage": {
+    "id": 28,
+    "from": "Triacastela",
+    "to": "Sarria",
+    "km": 18.4,
+    "profile": [
+      665,
+      800,
+      895,
+      700,
+      500,
+      420
+    ],
+    "cumulativeKm": 647.1,
+    "highlight": "Entre Triacastela et Sarria, de vieux chênes forment une voûte au-dessus des chemins creux. Entre les murets couverts de mousse, vous apercevez de minuscules hameaux galiciens.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/28/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/26/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/26/index.md",
+  "stage": {
+    "id": 26,
+    "from": "Villafranca del Bierzo",
+    "to": "O Cebreiro",
+    "km": 28.4,
+    "profile": [
+      504,
+      560,
+      630,
+      750,
+      1000,
+      1200,
+      1300
+    ],
+    "landmark": "O Cebreiro",
+    "landmarkKm": 27.5,
+    "cumulativeKm": 607.9,
+    "highlight": "En O Cebreiro, la niebla envuelve los muros bajos de las pallozas. Los gruesos tejados de paja de estas viviendas tradicionales gallegas casi rozan el suelo.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/26/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

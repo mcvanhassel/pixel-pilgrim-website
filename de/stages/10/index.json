@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/10/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/10/index.md",
+  "stage": {
+    "id": 10,
+    "from": "Santo Domingo",
+    "to": "Belorado",
+    "km": 22.9,
+    "profile": [
+      640,
+      700,
+      740,
+      770,
+      770
+    ],
+    "cumulativeKm": 232.9,
+    "highlight": "Vor Belorado werden die Getreidefelder immer weiter. Hoch über den Kirchenglocken türmen Weißstörche Zweig um Zweig zu mächtigen Nestern auf den Türmen auf.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/10/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/14/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/14/index.md",
+  "stage": {
+    "id": 14,
+    "from": "Hornillos del Camino",
+    "to": "Castrojeriz",
+    "km": 20.1,
+    "profile": [
+      825,
+      870,
+      900,
+      830,
+      800
+    ],
+    "landmark": "Ruins of San Antón",
+    "landmarkKm": 16,
+    "cumulativeKm": 324,
+    "highlight": "Vlak voor Castrojeriz loopt de weg onder de spitsbogen van San Antón door. In het hospitaal van dit klooster verzorgden de antonieten ooit zieke pelgrims.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/14/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

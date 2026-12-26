@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/02/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/02/index.md",
+  "stage": {
+    "id": 2,
+    "from": "Roncesvalles",
+    "to": "Zubiri",
+    "km": 21.4,
+    "profile": [
+      950,
+      920,
+      870,
+      900,
+      810,
+      650,
+      530
+    ],
+    "cumulativeKm": 45.6,
+    "highlight": "À Zubiri, deux arches de pierre enjambent l’Arga. Selon la légende, les animaux guérissaient de la rage après trois tours autour de la pile centrale du pont.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/02/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

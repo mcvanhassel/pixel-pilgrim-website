@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/05/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/05/index.md",
+  "stage": {
+    "id": 5,
+    "from": "Puente la Reina",
+    "to": "Estella",
+    "km": 21.6,
+    "profile": [
+      345,
+      420,
+      480,
+      440,
+      425
+    ],
+    "landmark": "The Queen's Bridge",
+    "landmarkKm": 0.5,
+    "cumulativeKm": 111.5,
+    "highlight": "Puente la Reina dankt zijn naam aan de boogbrug over de Arga. Het stenen wegdek loopt zachtjes omhoog tot halverwege de rivier.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/05/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

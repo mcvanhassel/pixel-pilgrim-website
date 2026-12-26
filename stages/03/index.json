@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/03/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/03/index.md",
+  "stage": {
+    "id": 3,
+    "from": "Zubiri",
+    "to": "Pamplona",
+    "km": 20.4,
+    "profile": [
+      530,
+      560,
+      480,
+      450,
+      420,
+      420
+    ],
+    "landmark": "Pamplona city walls",
+    "landmarkKm": 19,
+    "cumulativeKm": 66,
+    "highlight": "Beyond the orchards along the Arga, Pamplona rises behind massive stone walls. The narrow French Gate leads straight into the bustle of the old town.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/03/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

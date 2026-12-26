@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/15/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/15/index.md",
+  "stage": {
+    "id": 15,
+    "from": "Castrojeriz",
+    "to": "Frómista",
+    "km": 24.7,
+    "profile": [
+      800,
+      900,
+      770,
+      780,
+      780
+    ],
+    "landmark": "Alto de Mostelares",
+    "landmarkKm": 4,
+    "cumulativeKm": 348.7,
+    "highlight": "Dall’Alto de Mostelares, i campi intorno a Castrojeriz sembrano una coperta di ritagli di stoffa. Vicino a Frómista, il Canale di Castiglia li attraversa in linea retta.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/15/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

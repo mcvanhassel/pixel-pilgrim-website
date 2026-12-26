@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/08/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/08/index.md",
+  "stage": {
+    "id": 8,
+    "from": "Logroño",
+    "to": "Nájera",
+    "km": 28.9,
+    "profile": [
+      385,
+      440,
+      520,
+      600,
+      560,
+      485
+    ],
+    "cumulativeKm": 189.3,
+    "highlight": "At Nájera, the red earth of the vineyards rises up in sheer cliffs. Dark openings high in the rock reveal caves dug by hand.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/08/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

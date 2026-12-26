@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/06/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/06/index.md",
+  "stage": {
+    "id": 6,
+    "from": "Estella",
+    "to": "Los Arcos",
+    "km": 21.3,
+    "profile": [
+      425,
+      550,
+      650,
+      570,
+      480,
+      445
+    ],
+    "landmark": "Fuente del Vino",
+    "landmarkKm": 3,
+    "cumulativeKm": 132.8,
+    "highlight": "Junto ao mosteiro de Irache, duas torneiras partilham uma fonte no muro da adega. De uma sai água e da outra, vinho tinto.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/06/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

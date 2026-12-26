@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/21/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/21/index.md",
+  "stage": {
+    "id": 21,
+    "from": "León",
+    "to": "San Martín del Camino",
+    "km": 24.6,
+    "profile": [
+      840,
+      880,
+      920,
+      890,
+      870
+    ],
+    "cumulativeKm": 479,
+    "highlight": "En el horizonte despejado del Páramo asoma una seta gigantesca. Es el depósito de agua que anuncia desde lejos la llegada a San Martín del Camino.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/21/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

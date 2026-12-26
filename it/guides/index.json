@@ -1,0 +1,37 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/guides/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/guides/index.md",
+  "guides": [
+    {
+      "title": "Come fare il Cammino di Santiago virtuale partendo da casa",
+      "description": "Con le passeggiate di tutti i giorni puoi andare da Saint-Jean-Pied-de-Port a Santiago de Compostela. Comincia dal primo timbro.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/it/guides/virtual-camino/"
+    },
+    {
+      "title": "Quanti passi servono per fare il Cammino di Santiago?",
+      "description": "Stima quanti passi ti mancano per completare il Cammino Francese virtuale o arrivare al prossimo paese.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/it/guides/how-many-steps/"
+    },
+    {
+      "title": "Quanto dura il Cammino con 5.000 passi al giorno?",
+      "description": "Per il Cammino Francese virtuale calcola 205 giorni di cammino. Ecco cosa cambia se ti fermi nel fine settimana.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/it/guides/5000-steps-a-day/"
+    },
+    {
+      "title": "Trasforma la solita passeggiata in una piccola avventura",
+      "description": "Dai una meta al tuo giro nel quartiere e cerca un dettaglio che ti ricordi il Cammino.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/it/guides/walking-adventure/"
+    },
+    {
+      "title": "Il Cammino Francese in 33 tappe virtuali",
+      "description": "Usa questi punti di riferimento per orientarti lungo i 765,4 km del percorso di Pixel Pilgrim fino a Santiago de Compostela.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/it/guides/camino-frances/"
+    },
+    {
+      "title": "Come collegare Pixel Pilgrim all’app Salute di Apple",
+      "description": "Consenti la lettura dei passi, verifica perché manca una passeggiata e scegli a quali dati dare accesso.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/it/guides/apple-health/"
+    }
+  ]
+}

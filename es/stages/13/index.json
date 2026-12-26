@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/13/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/13/index.md",
+  "stage": {
+    "id": 13,
+    "from": "Burgos",
+    "to": "Hornillos del Camino",
+    "km": 21,
+    "profile": [
+      860,
+      900,
+      950,
+      880,
+      825
+    ],
+    "cumulativeKm": 303.9,
+    "highlight": "Al oeste de Burgos, la Meseta se despliega como una inmensa hoja de papel. Las casas de Hornillos del Camino caben en un solo renglón.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/13/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

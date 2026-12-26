@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/02/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/02/index.md",
+  "stage": {
+    "id": 2,
+    "from": "Roncesvalles",
+    "to": "Zubiri",
+    "km": 21.4,
+    "profile": [
+      950,
+      920,
+      870,
+      900,
+      810,
+      650,
+      530
+    ],
+    "cumulativeKm": 45.6,
+    "highlight": "Two stone arches span the Arga at Zubiri. According to local legend, circling the bridge’s central pier three times cured animals of rabies.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/02/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

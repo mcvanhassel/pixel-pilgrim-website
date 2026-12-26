@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/10/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/10/index.md",
+  "stage": {
+    "id": 10,
+    "from": "Santo Domingo",
+    "to": "Belorado",
+    "km": 22.9,
+    "profile": [
+      640,
+      700,
+      740,
+      770,
+      770
+    ],
+    "cumulativeKm": 232.9,
+    "highlight": "As the grain fields widen towards Belorado, church towers double as nesting sites. White storks build great untidy platforms of sticks above the bells.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/10/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

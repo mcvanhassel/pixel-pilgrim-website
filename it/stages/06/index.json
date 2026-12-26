@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/06/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/06/index.md",
+  "stage": {
+    "id": 6,
+    "from": "Estella",
+    "to": "Los Arcos",
+    "km": 21.3,
+    "profile": [
+      425,
+      550,
+      650,
+      570,
+      480,
+      445
+    ],
+    "landmark": "Fuente del Vino",
+    "landmarkKm": 3,
+    "cumulativeKm": 132.8,
+    "highlight": "Accanto al monastero di Irache, sul muro della cantina, c’è una fontana con due rubinetti. Da uno sgorga acqua, dall’altro vino rosso.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/06/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

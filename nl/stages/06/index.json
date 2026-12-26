@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/06/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/06/index.md",
+  "stage": {
+    "id": 6,
+    "from": "Estella",
+    "to": "Los Arcos",
+    "km": 21.3,
+    "profile": [
+      425,
+      550,
+      650,
+      570,
+      480,
+      445
+    ],
+    "landmark": "Fuente del Vino",
+    "landmarkKm": 3,
+    "cumulativeKm": 132.8,
+    "highlight": "Naast het klooster van Irache zitten twee kraantjes in de muur van het wijnhuis. Uit het ene komt water, uit het andere rode wijn.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/06/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

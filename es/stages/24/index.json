@@ -1,0 +1,27 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/24/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/24/index.md",
+  "stage": {
+    "id": 24,
+    "from": "Rabanal del Camino",
+    "to": "Molinaseca",
+    "km": 25.6,
+    "profile": [
+      1150,
+      1350,
+      1505,
+      1400,
+      1000,
+      700,
+      600
+    ],
+    "landmark": "Cruz de Ferro · 1,505 m",
+    "landmarkKm": 8,
+    "cumulativeKm": 548.9,
+    "highlight": "Pasado Foncebadón, una pequeña cruz de hierro corona un alto poste de madera. A los pies de la Cruz de Ferro se apilan piedras que los peregrinos traen de casa.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/24/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

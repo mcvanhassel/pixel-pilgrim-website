@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/25/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/25/index.md",
+  "stage": {
+    "id": 25,
+    "from": "Molinaseca",
+    "to": "Villafranca del Bierzo",
+    "km": 30.6,
+    "profile": [
+      600,
+      540,
+      560,
+      520,
+      504
+    ],
+    "landmark": "Templar castle of Ponferrada",
+    "landmarkKm": 7.5,
+    "cumulativeKm": 579.5,
+    "highlight": "Au-dessus du Sil, les tours du château de Ponferrada dépassent des créneaux. Les Templiers ont autrefois gardé cette forteresse sur la route de Villafranca del Bierzo.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/25/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

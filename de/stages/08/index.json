@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/08/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/08/index.md",
+  "stage": {
+    "id": 8,
+    "from": "Logroño",
+    "to": "Nájera",
+    "km": 28.9,
+    "profile": [
+      385,
+      440,
+      520,
+      600,
+      560,
+      485
+    ],
+    "cumulativeKm": 189.3,
+    "highlight": "In Nájera türmt sich die rote Erde der Weinberge zu steilen Felswänden auf. Dunkle Öffnungen hoch oben im Gestein verraten von Menschenhand geschaffene Höhlen.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/08/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

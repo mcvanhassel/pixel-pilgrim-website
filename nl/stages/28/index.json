@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/28/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/28/index.md",
+  "stage": {
+    "id": 28,
+    "from": "Triacastela",
+    "to": "Sarria",
+    "km": 18.4,
+    "profile": [
+      665,
+      800,
+      895,
+      700,
+      500,
+      420
+    ],
+    "cumulativeKm": 647.1,
+    "highlight": "Tussen Triacastela en Sarria vormen oude eiken een dak boven de holle wegen. Door openingen in bemoste stenen muurtjes zijn kleine Galicische gehuchten te zien.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/28/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

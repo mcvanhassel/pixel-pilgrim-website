@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/03/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/03/index.md",
+  "stage": {
+    "id": 3,
+    "from": "Zubiri",
+    "to": "Pamplona",
+    "km": 20.4,
+    "profile": [
+      530,
+      560,
+      480,
+      450,
+      420,
+      420
+    ],
+    "landmark": "Pamplona city walls",
+    "landmarkKm": 19,
+    "cumulativeKm": 66,
+    "highlight": "Hinter den Gemüsegärten am Arga erheben sich die mächtigen Stadtmauern von Pamplona. Durch das schmale Frankreichtor geht es mitten ins Getümmel der Altstadt.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/03/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

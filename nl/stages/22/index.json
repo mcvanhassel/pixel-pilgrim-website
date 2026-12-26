@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/22/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/22/index.md",
+  "stage": {
+    "id": 22,
+    "from": "San Martín del Camino",
+    "to": "Astorga",
+    "km": 23.7,
+    "profile": [
+      870,
+      850,
+      820,
+      900,
+      870
+    ],
+    "landmark": "Puente de Órbigo",
+    "landmarkKm": 7,
+    "cumulativeKm": 502.7,
+    "highlight": "In 1434 daagden ridder Suero de Quiñones en zijn metgezellen bij de lange stenen brug van Hospital de Órbigo passerende ridders uit voor een steekspel.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/22/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

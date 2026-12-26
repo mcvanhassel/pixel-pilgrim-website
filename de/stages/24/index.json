@@ -1,0 +1,27 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/24/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/24/index.md",
+  "stage": {
+    "id": 24,
+    "from": "Rabanal del Camino",
+    "to": "Molinaseca",
+    "km": 25.6,
+    "profile": [
+      1150,
+      1350,
+      1505,
+      1400,
+      1000,
+      700,
+      600
+    ],
+    "landmark": "Cruz de Ferro · 1,505 m",
+    "landmarkKm": 8,
+    "cumulativeKm": 548.9,
+    "highlight": "Hinter Foncebadón trägt ein hoher Holzpfahl ein kleines Eisenkreuz. Am Fuß der Cruz de Ferro wächst ein Hügel aus Steinen, die Pilger von zu Hause mitbringen.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/24/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

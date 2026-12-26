@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/18/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/18/index.md",
+  "stage": {
+    "id": 18,
+    "from": "Terradillos",
+    "to": "El Burgo Ranero",
+    "km": 23.2,
+    "profile": [
+      880,
+      850,
+      810,
+      870,
+      880
+    ],
+    "landmark": "Sahagún · halfway point",
+    "landmarkKm": 13,
+    "cumulativeKm": 417,
+    "highlight": "Near Sahagún, two stone figures mark the symbolic halfway point of the French Way. For once, looking back feels just as good as looking ahead.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/18/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

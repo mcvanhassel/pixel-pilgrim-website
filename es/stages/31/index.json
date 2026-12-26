@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/31/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/31/index.md",
+  "stage": {
+    "id": 31,
+    "from": "Palas de Rei",
+    "to": "Arzúa",
+    "km": 28.5,
+    "profile": [
+      565,
+      500,
+      450,
+      510,
+      390
+    ],
+    "cumulativeKm": 722.6,
+    "highlight": "Tras las suaves lomas de Melide aparece Arzúa, famosa por su queso cremoso. Bajo la fina corteza del Arzúa-Ulloa se esconde una pasta blanda de color amarillo pálido.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/31/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

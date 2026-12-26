@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/06/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/06/index.md",
+  "stage": {
+    "id": 6,
+    "from": "Estella",
+    "to": "Los Arcos",
+    "km": 21.3,
+    "profile": [
+      425,
+      550,
+      650,
+      570,
+      480,
+      445
+    ],
+    "landmark": "Fuente del Vino",
+    "landmarkKm": 3,
+    "cumulativeKm": 132.8,
+    "highlight": "Neben dem Kloster Irache sitzen zwei Zapfhähne in der Mauer des Weinguts. Aus dem einen fließt Wasser, aus dem anderen kommt Rotwein.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/06/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

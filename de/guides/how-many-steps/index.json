@@ -1,0 +1,21 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/guides/how-many-steps/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/guides/how-many-steps/index.md",
+  "title": "Wie viele Schritte brauchst du für den Jakobsweg?",
+  "description": "So schätzt du die Schrittzahl für den ganzen Camino Francés oder nur bis zum nächsten Ort.",
+  "sections": [
+    {
+      "title": "Mit der genauen Strecke rechnen",
+      "body": "Der virtuelle Weg ist 765,4 km lang. Für das Tempo Realistic teilst du 765.400 Meter durch die geschätzte Schrittlänge von 0,75 Metern. Aufgerundet sind das 1.020.534 Schritte bis Santiago."
+    },
+    {
+      "title": "Ein Zwischenziel setzen",
+      "body": "Für den ersten Stempel teilst du 24.200 durch 0,75 und erhältst aufgerundet 32.267 Schritte. Fehlen dir noch 3 km bis zum nächsten Ort, sind das 4.000 Schritte."
+    },
+    {
+      "title": "Das Tempo berücksichtigen",
+      "body": "Mit Steady zählt die anderthalbfache Strecke. So kommst du auf 680.356 Schritte. Swift verdoppelt die Strecke, also reichen 510.267 Schritte. Liefert Apple Health eine gemessene Distanz, kann deine Schrittzahl von diesen Schätzungen abweichen."
+    }
+  ]
+}

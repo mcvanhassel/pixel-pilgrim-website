@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/21/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/21/index.md",
+  "stage": {
+    "id": 21,
+    "from": "León",
+    "to": "San Martín del Camino",
+    "km": 24.6,
+    "profile": [
+      840,
+      880,
+      920,
+      890,
+      870
+    ],
+    "cumulativeKm": 479,
+    "highlight": "Am Horizont der weiten Hochebene des Páramo taucht ein riesiger Pilz auf. Es ist der Wasserturm, der schon von Weitem San Martín del Camino ankündigt.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/21/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

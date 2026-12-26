@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/02/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/02/index.md",
+  "stage": {
+    "id": 2,
+    "from": "Roncesvalles",
+    "to": "Zubiri",
+    "km": 21.4,
+    "profile": [
+      950,
+      920,
+      870,
+      900,
+      810,
+      650,
+      530
+    ],
+    "cumulativeKm": 45.6,
+    "highlight": "In Zubiri overspannen twee stenen bogen de Arga. Volgens de legende genazen dieren van hondsdolheid als ze drie keer rond de middelste brugpijler liepen.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/02/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

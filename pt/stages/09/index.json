@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/09/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/09/index.md",
+  "stage": {
+    "id": 9,
+    "from": "Nájera",
+    "to": "Santo Domingo",
+    "km": 20.7,
+    "profile": [
+      485,
+      540,
+      620,
+      660,
+      640
+    ],
+    "cumulativeKm": 210,
+    "highlight": "Na catedral de Santo Domingo vivem um galo e uma galinha. Reza a lenda que um galo assado cantou para provar a inocência de um peregrino.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/09/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

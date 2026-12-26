@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/31/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/31/index.md",
+  "stage": {
+    "id": 31,
+    "from": "Palas de Rei",
+    "to": "Arzúa",
+    "km": 28.5,
+    "profile": [
+      565,
+      500,
+      450,
+      510,
+      390
+    ],
+    "cumulativeKm": 722.6,
+    "highlight": "Beyond the rolling hills of Melide lies Arzúa, home to a famously creamy cheese. Beneath its thin rind, Arzúa-Ulloa is soft and pale yellow.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/31/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

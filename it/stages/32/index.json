@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/32/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/32/index.md",
+  "stage": {
+    "id": 32,
+    "from": "Arzúa",
+    "to": "O Pedrouzo",
+    "km": 22.8,
+    "profile": [
+      390,
+      400,
+      350,
+      310,
+      280
+    ],
+    "cumulativeKm": 745.4,
+    "highlight": "Sulla via di O Pedrouzo, la corteccia si stacca in lunghe strisce dai tronchi chiari degli eucalipti. Ormai una sola tappa separa questi boschi da Santiago.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/32/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

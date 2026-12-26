@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/10/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/10/index.md",
+  "stage": {
+    "id": 10,
+    "from": "Santo Domingo",
+    "to": "Belorado",
+    "km": 22.9,
+    "profile": [
+      640,
+      700,
+      740,
+      770,
+      770
+    ],
+    "cumulativeKm": 232.9,
+    "highlight": "Les champs de céréales s’étendent à perte de vue aux abords de Belorado. Au sommet des clochers, les cigognes blanches entassent des branches pour bâtir leurs immenses nids.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/10/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

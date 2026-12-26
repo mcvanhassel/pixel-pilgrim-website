@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/10/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/10/index.md",
+  "stage": {
+    "id": 10,
+    "from": "Santo Domingo",
+    "to": "Belorado",
+    "km": 22.9,
+    "profile": [
+      640,
+      700,
+      740,
+      770,
+      770
+    ],
+    "cumulativeKm": 232.9,
+    "highlight": "Richting Belorado worden de graanvelden steeds weidser. Hoog boven de kerkklokken bouwen ooievaars hun nesten, enorme takkenbossen die op de torens lijken te balanceren.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/10/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

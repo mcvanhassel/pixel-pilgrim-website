@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/11/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/11/index.md",
+  "stage": {
+    "id": 11,
+    "from": "Belorado",
+    "to": "San Juan de Ortega",
+    "km": 23.9,
+    "profile": [
+      770,
+      850,
+      1000,
+      1150,
+      1000
+    ],
+    "landmark": "Montes de Oca",
+    "landmarkKm": 12,
+    "cumulativeKm": 256.8,
+    "highlight": "In de Montes de Oca sluit het eikenbos zich rond het pad. Over deze heuvels voor San Juan de Ortega doen nog altijd verhalen over struikrovers de ronde.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/11/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

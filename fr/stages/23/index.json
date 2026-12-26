@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/23/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/23/index.md",
+  "stage": {
+    "id": 23,
+    "from": "Astorga",
+    "to": "Rabanal del Camino",
+    "km": 20.6,
+    "profile": [
+      870,
+      950,
+      1050,
+      1120,
+      1150
+    ],
+    "cumulativeKm": 523.3,
+    "highlight": "Sur la route de Rabanal, même l’ordre des plats change. Le cocido maragato commence par les viandes, suivies des pois chiches et des légumes, et finit par la soupe.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/23/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

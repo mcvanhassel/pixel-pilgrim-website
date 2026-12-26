@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/11/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/11/index.md",
+  "stage": {
+    "id": 11,
+    "from": "Belorado",
+    "to": "San Juan de Ortega",
+    "km": 23.9,
+    "profile": [
+      770,
+      850,
+      1000,
+      1150,
+      1000
+    ],
+    "landmark": "Montes de Oca",
+    "landmarkKm": 12,
+    "cumulativeKm": 256.8,
+    "highlight": "In den Montes de Oca rücken die Eichen dicht an den Weg heran. Um diese Hügel vor San Juan de Ortega ranken sich noch heute Räubergeschichten.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/11/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

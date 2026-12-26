@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/16/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/16/index.md",
+  "stage": {
+    "id": 16,
+    "from": "Frómista",
+    "to": "Carrión de los Condes",
+    "km": 18.8,
+    "profile": [
+      780,
+      790,
+      810,
+      830,
+      830
+    ],
+    "cumulativeKm": 367.5,
+    "highlight": "À Carrión de los Condes, une procession de personnages en pierre suit la courbe du portail de l’église Saint-Jacques. Vous y reconnaîtrez des artisans du Moyen Âge au travail.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/16/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

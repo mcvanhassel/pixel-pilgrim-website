@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/11/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/11/index.md",
+  "stage": {
+    "id": 11,
+    "from": "Belorado",
+    "to": "San Juan de Ortega",
+    "km": 23.9,
+    "profile": [
+      770,
+      850,
+      1000,
+      1150,
+      1000
+    ],
+    "landmark": "Montes de Oca",
+    "landmarkKm": 12,
+    "cumulativeKm": 256.8,
+    "highlight": "Nos Montes de Oca, o carvalhal fecha-se sobre o caminho. Nestas colinas, antes de San Juan de Ortega, ainda se contam histórias de salteadores.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/11/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

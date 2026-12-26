@@ -1,0 +1,28 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/01/",
+  "language": "de",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/de/stages/01/index.md",
+  "stage": {
+    "id": 1,
+    "from": "Saint-Jean-Pied-de-Port",
+    "to": "Roncesvalles",
+    "km": 24.2,
+    "profile": [
+      170,
+      250,
+      500,
+      790,
+      1050,
+      1300,
+      1430,
+      950
+    ],
+    "landmark": "Col de Lepoeder · 1,430 m",
+    "landmarkKm": 20,
+    "cumulativeKm": 24.2,
+    "highlight": "Am Pass von Lepoeder gehen die offenen Bergweiden der Pyrenäen in dichten Buchenwald über. Unter dem Blätterdach beginnt der Abstieg nach Roncesvalles.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/de/stages/01/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

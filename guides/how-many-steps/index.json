@@ -1,0 +1,21 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/guides/how-many-steps/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/guides/how-many-steps/index.md",
+  "title": "How many steps does it take to walk the Camino?",
+  "description": "Estimate your step count for the full Camino Francés or just the next town in Pixel Pilgrim.",
+  "sections": [
+    {
+      "title": "Start with the unrounded distance",
+      "body": "The virtual route covers 765.4 km. At Realistic pace, divide 765,400 metres by 0.75 metres per step and round up. That gives you 1,020,534 steps to Santiago."
+    },
+    {
+      "title": "Work out a shorter goal",
+      "body": "For the first stamp, divide 24,200 by 0.75: that’s 32,267 steps. For a town 3 km away, the same calculation gives you 4,000 steps."
+    },
+    {
+      "title": "Check your pace setting",
+      "body": "Using the same estimate throughout, Steady counts 1.5 times the distance, so you’d need 680,356 steps. Swift doubles it, for 510,267 steps. Your total may differ if Apple Health supplies measured distance."
+    }
+  ]
+}

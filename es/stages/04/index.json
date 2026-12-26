@@ -1,0 +1,27 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/04/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/04/index.md",
+  "stage": {
+    "id": 4,
+    "from": "Pamplona",
+    "to": "Puente la Reina",
+    "km": 23.9,
+    "profile": [
+      420,
+      480,
+      600,
+      770,
+      600,
+      450,
+      345
+    ],
+    "landmark": "Alto del Perdón",
+    "landmarkKm": 13,
+    "cumulativeKm": 89.9,
+    "highlight": "En la cresta del Alto del Perdón, una comitiva de peregrinos de metal se inclina contra el viento. Detrás giran las grandes aspas blancas de los aerogeneradores.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/04/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

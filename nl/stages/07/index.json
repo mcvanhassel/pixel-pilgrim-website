@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/07/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/07/index.md",
+  "stage": {
+    "id": 7,
+    "from": "Los Arcos",
+    "to": "Logroño",
+    "km": 27.6,
+    "profile": [
+      445,
+      480,
+      570,
+      500,
+      440,
+      385
+    ],
+    "cumulativeKm": 160.4,
+    "highlight": "Rijen wijnstokken volgen de glooiingen van de heuvels van La Rioja. In Logroño stroomt de brede Ebro onder de bogen van de Stenen Brug door.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/07/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

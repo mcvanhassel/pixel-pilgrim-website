@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/32/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/32/index.md",
+  "stage": {
+    "id": 32,
+    "from": "Arzúa",
+    "to": "O Pedrouzo",
+    "km": 22.8,
+    "profile": [
+      390,
+      400,
+      350,
+      310,
+      280
+    ],
+    "cumulativeKm": 745.4,
+    "highlight": "Vers O Pedrouzo, l’écorce se détache en longs rubans des troncs clairs des eucalyptus. Une seule étape vous sépare désormais de Saint-Jacques-de-Compostelle.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/32/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

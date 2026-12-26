@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/20/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/20/index.md",
+  "stage": {
+    "id": 20,
+    "from": "Mansilla de las Mulas",
+    "to": "León",
+    "km": 18.5,
+    "profile": [
+      800,
+      820,
+      860,
+      900,
+      840
+    ],
+    "landmark": "León Cathedral",
+    "landmarkKm": 18,
+    "cumulativeKm": 454.4,
+    "highlight": "En la catedral de León, la luz del sol se tiñe al atravesar las vidrieras. Manchas de rojo rubí y azul intenso recorren despacio las losas del suelo.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/20/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

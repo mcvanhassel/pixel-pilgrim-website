@@ -1,0 +1,24 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/28/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/28/index.md",
+  "stage": {
+    "id": 28,
+    "from": "Triacastela",
+    "to": "Sarria",
+    "km": 18.4,
+    "profile": [
+      665,
+      800,
+      895,
+      700,
+      500,
+      420
+    ],
+    "cumulativeKm": 647.1,
+    "highlight": "Entre Triacastela e Sarria, as copas dos velhos carvalhos entrelaçam-se sobre caminhos fundos. Pelas aberturas nos muros cobertos de musgo avistam-se pequenas aldeias galegas.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/28/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

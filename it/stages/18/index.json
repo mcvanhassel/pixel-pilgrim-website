@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/18/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/18/index.md",
+  "stage": {
+    "id": 18,
+    "from": "Terradillos",
+    "to": "El Burgo Ranero",
+    "km": 23.2,
+    "profile": [
+      880,
+      850,
+      810,
+      870,
+      880
+    ],
+    "landmark": "Sahagún · halfway point",
+    "landmarkKm": 13,
+    "cumulativeKm": 417,
+    "highlight": "Alle porte di Sahagún, due figure di pietra segnano la metà simbolica del Cammino Francese. Qui voltarsi indietro dà la stessa soddisfazione che guardare avanti.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/18/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/05/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/05/index.md",
+  "stage": {
+    "id": 5,
+    "from": "Puente la Reina",
+    "to": "Estella",
+    "km": 21.6,
+    "profile": [
+      345,
+      420,
+      480,
+      440,
+      425
+    ],
+    "landmark": "The Queen's Bridge",
+    "landmarkKm": 0.5,
+    "cumulativeKm": 111.5,
+    "highlight": "Le pont qui a donné son nom à Puente la Reina enjambe l’Arga. Sa chaussée de pierre monte en pente douce jusqu’au milieu de la rivière.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/05/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

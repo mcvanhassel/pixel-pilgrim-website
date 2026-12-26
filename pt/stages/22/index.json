@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/22/",
+  "language": "pt",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/pt/stages/22/index.md",
+  "stage": {
+    "id": 22,
+    "from": "San Martín del Camino",
+    "to": "Astorga",
+    "km": 23.7,
+    "profile": [
+      870,
+      850,
+      820,
+      900,
+      870
+    ],
+    "landmark": "Puente de Órbigo",
+    "landmarkKm": 7,
+    "cumulativeKm": 502.7,
+    "highlight": "Em 1434, junto à longa ponte de pedra de Hospital de Órbigo, Suero de Quiñones e os seus companheiros desafiaram para uma justa os cavaleiros que por ali passavam.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/pt/stages/22/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

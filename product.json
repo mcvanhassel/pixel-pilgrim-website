@@ -1,0 +1,108 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/index.md",
+  "name": "Pixel Pilgrim",
+  "developer": "Maurits van Hassel",
+  "appStoreId": "6790551405",
+  "appStore": "https://apps.apple.com/app/id6790551405",
+  "platforms": [
+    "iOS 15.0+",
+    "iPadOS 15.0+"
+  ],
+  "appLanguages": [
+    "en"
+  ],
+  "websiteLanguages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl",
+    "pt"
+  ],
+  "route": "Camino Francés",
+  "totalKm": 765.4,
+  "stages": 33,
+  "freeStages": 4,
+  "freeKm": 89.9,
+  "fullRoute": "one-time in-app purchase",
+  "subscription": false,
+  "ads": false,
+  "accountRequired": false,
+  "locationRequired": false,
+  "privacyPolicy": "https://www.flipfocus.nl/pilgrim-privacy-policy.html",
+  "support": "https://www.flipfocus.nl/contact/",
+  "description": "Turn daily steps into a virtual Camino Francés on iPhone and iPad. Walk 33 pixel-art stages, collect passport stamps and reach Santiago. The first four stages are free.",
+  "pricing": [
+    [
+      "First four stages",
+      "Walk 89.9 km to Puente la Reina for free. Customize your pilgrim and collect the first four stamps."
+    ],
+    [
+      "The Full Camino",
+      "Unlock the remaining 29 stages with one purchase. Extra distance already walked counts when you unlock. Check the App Store for your local price."
+    ]
+  ],
+  "features": [
+    [
+      "Make it yours",
+      "Choose a hat, tunic and backpack. Connect Apple Health to count your steps with your permission."
+    ],
+    [
+      "Walk anywhere",
+      "Take on a daily quest, watch the landscape change and check the widget for your next town."
+    ],
+    [
+      "Follow the trail",
+      "See where you are on the pixel map. Your arrival forecast adapts to your walking pace."
+    ],
+    [
+      "Discover each stop",
+      "Explore elevation profiles, landmarks and local stories in the stage guide."
+    ],
+    [
+      "Celebrate arrival",
+      "Finish a stage and collect its stamp. Reach Santiago to earn a virtual Compostela."
+    ],
+    [
+      "Keep your memories",
+      "Look back at your walking history, see your streaks and share a pixel postcard."
+    ]
+  ],
+  "faq": [
+    {
+      "question": "Do I have to travel to Spain?",
+      "answer": "No. Your everyday steps count wherever you walk. Pixel Pilgrim is a virtual journey, not a GPS trail guide.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/#answer-1"
+    },
+    {
+      "question": "How far is the route?",
+      "answer": "The app’s Camino Francés covers 765.4 km in 33 stages from Saint-Jean-Pied-de-Port to Santiago de Compostela.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/#answer-2"
+    },
+    {
+      "question": "Which devices and languages are supported?",
+      "answer": "Pixel Pilgrim is available in English for iPhone and iPad running iOS or iPadOS 15 or later. The website is available in seven languages.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/#answer-3"
+    },
+    {
+      "question": "Does it need my location?",
+      "answer": "No. With permission, Pixel Pilgrim reads walking data from Apple Health. Progress stays on your device. No account, ads or location tracking.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/#answer-4"
+    },
+    {
+      "question": "Why haven’t my steps appeared yet?",
+      "answer": "Apple Health may update in batches. Check the app’s read permissions in Health, allow a few minutes for the data to arrive, then reopen Pixel Pilgrim.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/#answer-5"
+    },
+    {
+      "question": "Is there a subscription?",
+      "answer": "No. Stages 1–4 are free. The Full Camino is an optional one-time purchase.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/#answer-6"
+    }
+  ],
+  "stageData": "https://pixelpilgrim.mcvanhassel.com/stages/index.json",
+  "guides": "https://pixelpilgrim.mcvanhassel.com/guides/index.json"
+}

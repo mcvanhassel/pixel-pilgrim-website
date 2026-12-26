@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/17/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/17/index.md",
+  "stage": {
+    "id": 17,
+    "from": "Carrión de los Condes",
+    "to": "Terradillos",
+    "km": 26.3,
+    "profile": [
+      830,
+      850,
+      880,
+      900,
+      880
+    ],
+    "cumulativeKm": 393.8,
+    "highlight": "Après Carrión, l’ancienne voie romaine file à travers champs sur des kilomètres. Sur la route de Terradillos, même un arbre solitaire devient un point de repère.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/17/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

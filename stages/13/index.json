@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/13/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/13/index.md",
+  "stage": {
+    "id": 13,
+    "from": "Burgos",
+    "to": "Hornillos del Camino",
+    "km": 21,
+    "profile": [
+      860,
+      900,
+      950,
+      880,
+      825
+    ],
+    "cumulativeKm": 303.9,
+    "highlight": "West of Burgos, the Meseta opens like a vast sheet of paper. The long, narrow village of Hornillos del Camino fills a single line.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/13/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

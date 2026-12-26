@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/02/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/02/index.md",
+  "stage": {
+    "id": 2,
+    "from": "Roncesvalles",
+    "to": "Zubiri",
+    "km": 21.4,
+    "profile": [
+      950,
+      920,
+      870,
+      900,
+      810,
+      650,
+      530
+    ],
+    "cumulativeKm": 45.6,
+    "highlight": "Dos arcos de piedra salvan el Arga en Zubiri. Según la leyenda, los animales se curaban de la rabia al dar tres vueltas al pilar central del puente.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/02/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

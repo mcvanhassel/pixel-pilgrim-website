@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/27/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/27/index.md",
+  "stage": {
+    "id": 27,
+    "from": "O Cebreiro",
+    "to": "Triacastela",
+    "km": 20.8,
+    "profile": [
+      1300,
+      1270,
+      1335,
+      1100,
+      850,
+      665
+    ],
+    "landmark": "Alto do Poio",
+    "landmarkKm": 8.5,
+    "cumulativeKm": 628.7,
+    "highlight": "Beyond Alto do Poio, the hills fold into green pastures on the descent to Triacastela. In the mist, the sound of cowbells carries from field to field.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/27/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

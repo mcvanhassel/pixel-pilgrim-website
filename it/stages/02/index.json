@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/02/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/02/index.md",
+  "stage": {
+    "id": 2,
+    "from": "Roncesvalles",
+    "to": "Zubiri",
+    "km": 21.4,
+    "profile": [
+      950,
+      920,
+      870,
+      900,
+      810,
+      650,
+      530
+    ],
+    "cumulativeKm": 45.6,
+    "highlight": "A Zubiri due archi di pietra scavalcano il fiume Arga. Secondo la leggenda, gli animali guarivano dalla rabbia dopo tre giri intorno al pilone centrale del ponte.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/02/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

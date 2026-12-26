@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/10/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/10/index.md",
+  "stage": {
+    "id": 10,
+    "from": "Santo Domingo",
+    "to": "Belorado",
+    "km": 22.9,
+    "profile": [
+      640,
+      700,
+      740,
+      770,
+      770
+    ],
+    "cumulativeKm": 232.9,
+    "highlight": "Los campos de cereal se ensanchan camino de Belorado. Sobre los campanarios, las cigüeñas blancas amontonan ramas hasta formar enormes nidos que parecen guardar el equilibrio.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/10/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

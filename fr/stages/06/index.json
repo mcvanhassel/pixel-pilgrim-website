@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/06/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/06/index.md",
+  "stage": {
+    "id": 6,
+    "from": "Estella",
+    "to": "Los Arcos",
+    "km": 21.3,
+    "profile": [
+      425,
+      550,
+      650,
+      570,
+      480,
+      445
+    ],
+    "landmark": "Fuente del Vino",
+    "landmarkKm": 3,
+    "cumulativeKm": 132.8,
+    "highlight": "Près du monastère d’Irache, deux robinets ornent une fontaine dans le mur du domaine viticole. De l’un coule de l’eau, de l’autre du vin rouge.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/06/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

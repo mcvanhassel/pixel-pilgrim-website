@@ -1,0 +1,25 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/stages/14/",
+  "language": "en",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/stages/14/index.md",
+  "stage": {
+    "id": 14,
+    "from": "Hornillos del Camino",
+    "to": "Castrojeriz",
+    "km": 20.1,
+    "profile": [
+      825,
+      870,
+      900,
+      830,
+      800
+    ],
+    "landmark": "Ruins of San Antón",
+    "landmarkKm": 16,
+    "cumulativeKm": 324,
+    "highlight": "Just outside Castrojeriz, the road passes beneath the pointed arches of San Antón. Here the Antonine brothers once tended sick pilgrims in their hospital.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/stages/14/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

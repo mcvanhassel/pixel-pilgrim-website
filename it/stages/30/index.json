@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/30/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/30/index.md",
+  "stage": {
+    "id": 30,
+    "from": "Portomarín",
+    "to": "Palas de Rei",
+    "km": 24.8,
+    "profile": [
+      350,
+      550,
+      720,
+      650,
+      565
+    ],
+    "cumulativeKm": 694.1,
+    "highlight": "Intorno a Palas de Rei, accanto alle fattorie sorgono piccole costruzioni su pilastri di pietra. Sono gli hórreos, granai dalle strette fessure dove l’aria asciuga i cereali.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/30/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/17/",
+  "language": "nl",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/nl/stages/17/index.md",
+  "stage": {
+    "id": 17,
+    "from": "Carrión de los Condes",
+    "to": "Terradillos",
+    "km": 26.3,
+    "profile": [
+      830,
+      850,
+      880,
+      900,
+      880
+    ],
+    "cumulativeKm": 393.8,
+    "highlight": "Voorbij Carrión loopt de oude Romeinse weg kilometerslang door open akkerland. Op weg naar Terradillos is zelfs een eenzame boom al een herkenningspunt.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/nl/stages/17/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

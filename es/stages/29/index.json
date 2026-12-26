@@ -1,0 +1,26 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/29/",
+  "language": "es",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/es/stages/29/index.md",
+  "stage": {
+    "id": 29,
+    "from": "Sarria",
+    "to": "Portomarín",
+    "km": 22.2,
+    "profile": [
+      420,
+      550,
+      660,
+      600,
+      450,
+      350
+    ],
+    "landmark": "The 100 km marker",
+    "landmarkKm": 9,
+    "cumulativeKm": 669.3,
+    "highlight": "Pasado Ferreiros, un mojón de piedra pone cifra a lo que queda hasta Santiago. Solo 100 kilómetros separan este rincón tranquilo de Galicia de la catedral.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/es/stages/29/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

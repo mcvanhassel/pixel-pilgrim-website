@@ -1,0 +1,27 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/04/",
+  "language": "it",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/it/stages/04/index.md",
+  "stage": {
+    "id": 4,
+    "from": "Pamplona",
+    "to": "Puente la Reina",
+    "km": 23.9,
+    "profile": [
+      420,
+      480,
+      600,
+      770,
+      600,
+      450,
+      345
+    ],
+    "landmark": "Alto del Perdón",
+    "landmarkKm": 13,
+    "cumulativeKm": 89.9,
+    "highlight": "Sul crinale dell’Alto del Perdón, un corteo di pellegrini di metallo si piega controvento. Alle loro spalle girano le grandi pale bianche delle turbine eoliche.",
+    "url": "https://pixelpilgrim.mcvanhassel.com/it/stages/04/"
+  },
+  "route": "Camino Francés",
+  "virtual": true
+}

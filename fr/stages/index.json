@@ -1,0 +1,591 @@
+{
+  "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/",
+  "language": "fr",
+  "markdown": "https://pixelpilgrim.mcvanhassel.com/fr/stages/index.md",
+  "route": "Camino Francés",
+  "totalKm": 765.4,
+  "stages": [
+    {
+      "id": 1,
+      "from": "Saint-Jean-Pied-de-Port",
+      "to": "Roncesvalles",
+      "km": 24.2,
+      "profile": [
+        170,
+        250,
+        500,
+        790,
+        1050,
+        1300,
+        1430,
+        950
+      ],
+      "landmark": "Col de Lepoeder · 1,430 m",
+      "landmarkKm": 20,
+      "cumulativeKm": 24.2,
+      "highlight": "Au col de Lepoeder, les grands pâturages des Pyrénées cèdent la place à une hêtraie. Sous la voûte des branches commence la descente vers Roncevaux.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/01/"
+    },
+    {
+      "id": 2,
+      "from": "Roncesvalles",
+      "to": "Zubiri",
+      "km": 21.4,
+      "profile": [
+        950,
+        920,
+        870,
+        900,
+        810,
+        650,
+        530
+      ],
+      "cumulativeKm": 45.6,
+      "highlight": "À Zubiri, deux arches de pierre enjambent l’Arga. Selon la légende, les animaux guérissaient de la rage après trois tours autour de la pile centrale du pont.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/02/"
+    },
+    {
+      "id": 3,
+      "from": "Zubiri",
+      "to": "Pamplona",
+      "km": 20.4,
+      "profile": [
+        530,
+        560,
+        480,
+        450,
+        420,
+        420
+      ],
+      "landmark": "Pamplona city walls",
+      "landmarkKm": 19,
+      "cumulativeKm": 66,
+      "highlight": "Au-delà des jardins potagers de l’Arga se dressent les remparts de Pampelune. À peine la porte de France franchie, vous voilà dans l’animation de la vieille ville.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/03/"
+    },
+    {
+      "id": 4,
+      "from": "Pamplona",
+      "to": "Puente la Reina",
+      "km": 23.9,
+      "profile": [
+        420,
+        480,
+        600,
+        770,
+        600,
+        450,
+        345
+      ],
+      "landmark": "Alto del Perdón",
+      "landmarkKm": 13,
+      "cumulativeKm": 89.9,
+      "highlight": "Sur la crête de l’Alto del Perdón, une procession de pèlerins en métal se penche face au vent. Derrière eux tournent les grandes pales blanches des éoliennes.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/04/"
+    },
+    {
+      "id": 5,
+      "from": "Puente la Reina",
+      "to": "Estella",
+      "km": 21.6,
+      "profile": [
+        345,
+        420,
+        480,
+        440,
+        425
+      ],
+      "landmark": "The Queen's Bridge",
+      "landmarkKm": 0.5,
+      "cumulativeKm": 111.5,
+      "highlight": "Le pont qui a donné son nom à Puente la Reina enjambe l’Arga. Sa chaussée de pierre monte en pente douce jusqu’au milieu de la rivière.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/05/"
+    },
+    {
+      "id": 6,
+      "from": "Estella",
+      "to": "Los Arcos",
+      "km": 21.3,
+      "profile": [
+        425,
+        550,
+        650,
+        570,
+        480,
+        445
+      ],
+      "landmark": "Fuente del Vino",
+      "landmarkKm": 3,
+      "cumulativeKm": 132.8,
+      "highlight": "Près du monastère d’Irache, deux robinets ornent une fontaine dans le mur du domaine viticole. De l’un coule de l’eau, de l’autre du vin rouge.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/06/"
+    },
+    {
+      "id": 7,
+      "from": "Los Arcos",
+      "to": "Logroño",
+      "km": 27.6,
+      "profile": [
+        445,
+        480,
+        570,
+        500,
+        440,
+        385
+      ],
+      "cumulativeKm": 160.4,
+      "highlight": "Les rangs de vigne épousent les courbes des collines de la Rioja. À Logroño, les eaux de l’Èbre glissent sous les arches du pont de pierre.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/07/"
+    },
+    {
+      "id": 8,
+      "from": "Logroño",
+      "to": "Nájera",
+      "km": 28.9,
+      "profile": [
+        385,
+        440,
+        520,
+        600,
+        560,
+        485
+      ],
+      "cumulativeKm": 189.3,
+      "highlight": "À Nájera, la terre rouge des vignes se dresse en falaises abruptes. Les ouvertures sombres que vous apercevez là-haut sont des grottes creusées à la main.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/08/"
+    },
+    {
+      "id": 9,
+      "from": "Nájera",
+      "to": "Santo Domingo",
+      "km": 20.7,
+      "profile": [
+        485,
+        540,
+        620,
+        660,
+        640
+      ],
+      "cumulativeKm": 210,
+      "highlight": "Un coq et une poule vivent dans la cathédrale de Santo Domingo. Selon la légende, un coq rôti aurait chanté pour prouver l’innocence d’un pèlerin.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/09/"
+    },
+    {
+      "id": 10,
+      "from": "Santo Domingo",
+      "to": "Belorado",
+      "km": 22.9,
+      "profile": [
+        640,
+        700,
+        740,
+        770,
+        770
+      ],
+      "cumulativeKm": 232.9,
+      "highlight": "Les champs de céréales s’étendent à perte de vue aux abords de Belorado. Au sommet des clochers, les cigognes blanches entassent des branches pour bâtir leurs immenses nids.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/10/"
+    },
+    {
+      "id": 11,
+      "from": "Belorado",
+      "to": "San Juan de Ortega",
+      "km": 23.9,
+      "profile": [
+        770,
+        850,
+        1000,
+        1150,
+        1000
+      ],
+      "landmark": "Montes de Oca",
+      "landmarkKm": 12,
+      "cumulativeKm": 256.8,
+      "highlight": "Dans les monts d’Oca, les chênes se resserrent autour du chemin. Sur ces collines avant San Juan de Ortega, on raconte encore des histoires de brigands.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/11/"
+    },
+    {
+      "id": 12,
+      "from": "San Juan de Ortega",
+      "to": "Burgos",
+      "km": 26.1,
+      "profile": [
+        1000,
+        1080,
+        980,
+        900,
+        860
+      ],
+      "landmark": "Burgos Cathedral",
+      "landmarkKm": 25.5,
+      "cumulativeKm": 282.9,
+      "highlight": "Vues de la place, les deux flèches de la cathédrale de Burgos semblent presque en apesanteur. La lumière traverse la dentelle de pierre jusqu’à la pointe.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/12/"
+    },
+    {
+      "id": 13,
+      "from": "Burgos",
+      "to": "Hornillos del Camino",
+      "km": 21,
+      "profile": [
+        860,
+        900,
+        950,
+        880,
+        825
+      ],
+      "cumulativeKm": 303.9,
+      "highlight": "À l’ouest de Burgos, la Meseta se déploie comme une immense feuille de papier. Les maisons de Hornillos del Camino tiennent sur une seule ligne.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/13/"
+    },
+    {
+      "id": 14,
+      "from": "Hornillos del Camino",
+      "to": "Castrojeriz",
+      "km": 20.1,
+      "profile": [
+        825,
+        870,
+        900,
+        830,
+        800
+      ],
+      "landmark": "Ruins of San Antón",
+      "landmarkKm": 16,
+      "cumulativeKm": 324,
+      "highlight": "Peu avant Castrojeriz, la route passe sous les arcs brisés de San Antón. Dans l’hôpital du couvent, les frères antonins soignaient autrefois les pèlerins malades.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/14/"
+    },
+    {
+      "id": 15,
+      "from": "Castrojeriz",
+      "to": "Frómista",
+      "km": 24.7,
+      "profile": [
+        800,
+        900,
+        770,
+        780,
+        780
+      ],
+      "landmark": "Alto de Mostelares",
+      "landmarkKm": 4,
+      "cumulativeKm": 348.7,
+      "highlight": "Du haut de l’Alto de Mostelares, les champs de Castrojeriz ressemblent à un assemblage de tissus. Près de Frómista, le canal de Castille y trace une ligne droite.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/15/"
+    },
+    {
+      "id": 16,
+      "from": "Frómista",
+      "to": "Carrión de los Condes",
+      "km": 18.8,
+      "profile": [
+        780,
+        790,
+        810,
+        830,
+        830
+      ],
+      "cumulativeKm": 367.5,
+      "highlight": "À Carrión de los Condes, une procession de personnages en pierre suit la courbe du portail de l’église Saint-Jacques. Vous y reconnaîtrez des artisans du Moyen Âge au travail.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/16/"
+    },
+    {
+      "id": 17,
+      "from": "Carrión de los Condes",
+      "to": "Terradillos",
+      "km": 26.3,
+      "profile": [
+        830,
+        850,
+        880,
+        900,
+        880
+      ],
+      "cumulativeKm": 393.8,
+      "highlight": "Après Carrión, l’ancienne voie romaine file à travers champs sur des kilomètres. Sur la route de Terradillos, même un arbre solitaire devient un point de repère.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/17/"
+    },
+    {
+      "id": 18,
+      "from": "Terradillos",
+      "to": "El Burgo Ranero",
+      "km": 23.2,
+      "profile": [
+        880,
+        850,
+        810,
+        870,
+        880
+      ],
+      "landmark": "Sahagún · halfway point",
+      "landmarkKm": 13,
+      "cumulativeKm": 417,
+      "highlight": "Aux abords de Sahagún, deux personnages en pierre marquent la moitié symbolique du Camino Francés. Ici, vous aurez autant de plaisir à regarder derrière vous que devant.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/18/"
+    },
+    {
+      "id": 19,
+      "from": "El Burgo Ranero",
+      "to": "Mansilla de las Mulas",
+      "km": 18.9,
+      "profile": [
+        880,
+        860,
+        830,
+        800,
+        800
+      ],
+      "cumulativeKm": 435.9,
+      "highlight": "Les épais remparts de Mansilla de las Mulas sont faits de galets arrondis. Juste derrière coule l’Esla, la rivière qui les a polis.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/19/"
+    },
+    {
+      "id": 20,
+      "from": "Mansilla de las Mulas",
+      "to": "León",
+      "km": 18.5,
+      "profile": [
+        800,
+        820,
+        860,
+        900,
+        840
+      ],
+      "landmark": "León Cathedral",
+      "landmarkKm": 18,
+      "cumulativeKm": 454.4,
+      "highlight": "Dans la cathédrale de León, le soleil prend les couleurs des vitraux. Des taches de lumière rouge rubis et bleu profond glissent lentement sur les dalles.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/20/"
+    },
+    {
+      "id": 21,
+      "from": "León",
+      "to": "San Martín del Camino",
+      "km": 24.6,
+      "profile": [
+        840,
+        880,
+        920,
+        890,
+        870
+      ],
+      "cumulativeKm": 479,
+      "highlight": "À l’horizon du vaste plateau du Páramo surgit un champignon géant. C’est le château d’eau qui vous annonce de loin le village de San Martín del Camino.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/21/"
+    },
+    {
+      "id": 22,
+      "from": "San Martín del Camino",
+      "to": "Astorga",
+      "km": 23.7,
+      "profile": [
+        870,
+        850,
+        820,
+        900,
+        870
+      ],
+      "landmark": "Puente de Órbigo",
+      "landmarkKm": 7,
+      "cumulativeKm": 502.7,
+      "highlight": "En 1434, près du long pont de pierre de Hospital de Órbigo, Suero de Quiñones et ses compagnons défièrent les chevaliers de passage à la joute.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/22/"
+    },
+    {
+      "id": 23,
+      "from": "Astorga",
+      "to": "Rabanal del Camino",
+      "km": 20.6,
+      "profile": [
+        870,
+        950,
+        1050,
+        1120,
+        1150
+      ],
+      "cumulativeKm": 523.3,
+      "highlight": "Sur la route de Rabanal, même l’ordre des plats change. Le cocido maragato commence par les viandes, suivies des pois chiches et des légumes, et finit par la soupe.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/23/"
+    },
+    {
+      "id": 24,
+      "from": "Rabanal del Camino",
+      "to": "Molinaseca",
+      "km": 25.6,
+      "profile": [
+        1150,
+        1350,
+        1505,
+        1400,
+        1000,
+        700,
+        600
+      ],
+      "landmark": "Cruz de Ferro · 1,505 m",
+      "landmarkKm": 8,
+      "cumulativeKm": 548.9,
+      "highlight": "Après Foncebadón, une petite croix de fer surmonte un grand mât de bois. Au pied de la Cruz de Ferro s’accumulent les pierres que les pèlerins apportent de chez eux.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/24/"
+    },
+    {
+      "id": 25,
+      "from": "Molinaseca",
+      "to": "Villafranca del Bierzo",
+      "km": 30.6,
+      "profile": [
+        600,
+        540,
+        560,
+        520,
+        504
+      ],
+      "landmark": "Templar castle of Ponferrada",
+      "landmarkKm": 7.5,
+      "cumulativeKm": 579.5,
+      "highlight": "Au-dessus du Sil, les tours du château de Ponferrada dépassent des créneaux. Les Templiers ont autrefois gardé cette forteresse sur la route de Villafranca del Bierzo.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/25/"
+    },
+    {
+      "id": 26,
+      "from": "Villafranca del Bierzo",
+      "to": "O Cebreiro",
+      "km": 28.4,
+      "profile": [
+        504,
+        560,
+        630,
+        750,
+        1000,
+        1200,
+        1300
+      ],
+      "landmark": "O Cebreiro",
+      "landmarkKm": 27.5,
+      "cumulativeKm": 607.9,
+      "highlight": "À O Cebreiro, la brume enveloppe les murs bas des pallozas. Les épais toits de chaume de ces maisons traditionnelles galiciennes touchent presque le sol.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/26/"
+    },
+    {
+      "id": 27,
+      "from": "O Cebreiro",
+      "to": "Triacastela",
+      "km": 20.8,
+      "profile": [
+        1300,
+        1270,
+        1335,
+        1100,
+        850,
+        665
+      ],
+      "landmark": "Alto do Poio",
+      "landmarkKm": 8.5,
+      "cumulativeKm": 628.7,
+      "highlight": "Après l’Alto do Poio, les prés verdoyants dévalent les pentes vers Triacastela. Dans la brume, le tintement des cloches des vaches porte d’un pré à l’autre.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/27/"
+    },
+    {
+      "id": 28,
+      "from": "Triacastela",
+      "to": "Sarria",
+      "km": 18.4,
+      "profile": [
+        665,
+        800,
+        895,
+        700,
+        500,
+        420
+      ],
+      "cumulativeKm": 647.1,
+      "highlight": "Entre Triacastela et Sarria, de vieux chênes forment une voûte au-dessus des chemins creux. Entre les murets couverts de mousse, vous apercevez de minuscules hameaux galiciens.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/28/"
+    },
+    {
+      "id": 29,
+      "from": "Sarria",
+      "to": "Portomarín",
+      "km": 22.2,
+      "profile": [
+        420,
+        550,
+        660,
+        600,
+        450,
+        350
+      ],
+      "landmark": "The 100 km marker",
+      "landmarkKm": 9,
+      "cumulativeKm": 669.3,
+      "highlight": "Après Ferreiros, une borne de pierre indique la distance qui vous sépare de Saint-Jacques. À peine 100 kilomètres entre ce coin paisible de Galice et la cathédrale.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/29/"
+    },
+    {
+      "id": 30,
+      "from": "Portomarín",
+      "to": "Palas de Rei",
+      "km": 24.8,
+      "profile": [
+        350,
+        550,
+        720,
+        650,
+        565
+      ],
+      "cumulativeKm": 694.1,
+      "highlight": "Autour de Palas de Rei, de petits greniers sur piliers de pierre côtoient les fermes. Les fentes étroites de ces hórreos laissent passer l’air qui sèche le grain.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/30/"
+    },
+    {
+      "id": 31,
+      "from": "Palas de Rei",
+      "to": "Arzúa",
+      "km": 28.5,
+      "profile": [
+        565,
+        500,
+        450,
+        510,
+        390
+      ],
+      "cumulativeKm": 722.6,
+      "highlight": "Au-delà des douces collines de Melide se trouve Arzúa, réputée pour son fromage crémeux. Sous sa fine croûte, l’Arzúa-Ulloa dévoile une pâte souple d’un jaune pâle.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/31/"
+    },
+    {
+      "id": 32,
+      "from": "Arzúa",
+      "to": "O Pedrouzo",
+      "km": 22.8,
+      "profile": [
+        390,
+        400,
+        350,
+        310,
+        280
+      ],
+      "cumulativeKm": 745.4,
+      "highlight": "Vers O Pedrouzo, l’écorce se détache en longs rubans des troncs clairs des eucalyptus. Une seule étape vous sépare désormais de Saint-Jacques-de-Compostelle.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/32/"
+    },
+    {
+      "id": 33,
+      "from": "O Pedrouzo",
+      "to": "Santiago de Compostela",
+      "km": 20,
+      "profile": [
+        280,
+        320,
+        370,
+        310,
+        260
+      ],
+      "landmark": "Monte do Gozo",
+      "landmarkKm": 15.5,
+      "cumulativeKm": 765.4,
+      "highlight": "Monte do Gozo signifie mont de la Joie. Depuis des siècles, les pèlerins guettent ici le premier aperçu des tours de la cathédrale de Saint-Jacques-de-Compostelle.",
+      "url": "https://pixelpilgrim.mcvanhassel.com/fr/stages/33/"
+    }
+  ]
+}
